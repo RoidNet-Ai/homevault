@@ -1,0 +1,353 @@
+{
+ "id": "homevault",
+ "package": "com.roidnet.homevault",
+ "nameEn": "Home Vault: Inventory & Claims",
+ "nameAr": "خزنة المنزل: الجرد والمطالبات",
+ "taglineEn": "What you own, what it is worth, and the proof you will need",
+ "taglineAr": "ما تملكه وقيمته والدليل الذي ستحتاجه",
+ "descriptionEn": "A home inventory by room: photos, receipts, serial numbers, warranty dates and replacement values, with a claim pack you can export after a fire, flood or theft.",
+ "readmeEn": "Room by room, item by item: what it is, what it cost, when the warranty ends, and a photo of the receipt. The app totals the replacement value of the home and exports a claim pack as a PDF, so an insurance conversation starts with a list instead of a memory.",
+ "motif": "vault",
+ "homeVariant": "counter",
+ "defaultCurrency": "USD",
+ "freeLimit": 15,
+ "private": true,
+ "palette": {
+  "paper": "#F5F2EE",
+  "ink": "#191A1C",
+  "primary": "#3B4A6B",
+  "accent": "#A8763E"
+ },
+ "record": {
+  "oneEn": "Item",
+  "oneAr": "غرض",
+  "manyEn": "Items",
+  "manyAr": "أغراض",
+  "titleField": "item",
+  "amountField": "value",
+  "dateField": "warranty",
+  "groupField": "room",
+  "doneField": "done"
+ },
+ "fields": [
+  {
+   "id": "item",
+   "type": "text",
+   "labelEn": "Item",
+   "labelAr": "الغرض",
+   "required": true,
+   "hintEn": "What it is",
+   "hintAr": "ما هو"
+  },
+  {
+   "id": "room",
+   "type": "choice",
+   "labelEn": "Room",
+   "labelAr": "الغرفة",
+   "options": [
+    {
+     "id": "living",
+     "en": "Living room",
+     "ar": "الصالة"
+    },
+    {
+     "id": "bedroom",
+     "en": "Bedroom",
+     "ar": "غرفة النوم"
+    },
+    {
+     "id": "kitchen",
+     "en": "Kitchen",
+     "ar": "المطبخ"
+    },
+    {
+     "id": "bath",
+     "en": "Bathroom",
+     "ar": "الحمام"
+    },
+    {
+     "id": "office",
+     "en": "Office",
+     "ar": "المكتب"
+    },
+    {
+     "id": "storage",
+     "en": "Storage",
+     "ar": "المخزن"
+    },
+    {
+     "id": "outdoor",
+     "en": "Outdoor",
+     "ar": "الخارج"
+    }
+   ]
+  },
+  {
+   "id": "category",
+   "type": "choice",
+   "labelEn": "Category",
+   "labelAr": "الفئة",
+   "options": [
+    {
+     "id": "electronics",
+     "en": "Electronics",
+     "ar": "إلكترونيات"
+    },
+    {
+     "id": "furniture",
+     "en": "Furniture",
+     "ar": "أثاث"
+    },
+    {
+     "id": "appliance",
+     "en": "Appliance",
+     "ar": "أجهزة"
+    },
+    {
+     "id": "jewelry",
+     "en": "Jewelry",
+     "ar": "مجوهرات"
+    },
+    {
+     "id": "tools",
+     "en": "Tools",
+     "ar": "أدوات"
+    },
+    {
+     "id": "other",
+     "en": "Other",
+     "ar": "أخرى"
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "type": "money",
+   "labelEn": "Replacement value",
+   "labelAr": "قيمة الاستبدال",
+   "required": true
+  },
+  {
+   "id": "purchased",
+   "type": "date",
+   "labelEn": "Bought on",
+   "labelAr": "تاريخ الشراء"
+  },
+  {
+   "id": "warranty",
+   "type": "date",
+   "labelEn": "Warranty ends",
+   "labelAr": "نهاية الضمان"
+  },
+  {
+   "id": "serial",
+   "type": "text",
+   "labelEn": "Serial or model",
+   "labelAr": "الرقم التسلسلي أو الطراز"
+  },
+  {
+   "id": "receipt",
+   "type": "photo",
+   "labelEn": "Receipt photo",
+   "labelAr": "صورة الإيصال"
+  },
+  {
+   "id": "note",
+   "type": "note",
+   "labelEn": "Notes",
+   "labelAr": "ملاحظات"
+  }
+ ],
+ "tools": [
+  {
+   "id": "roomtotal",
+   "titleEn": "Value of one room",
+   "titleAr": "قيمة غرفة واحدة",
+   "bodyEn": "Add the replacement values you have entered for a room to see what it would cost to refurnish it.",
+   "bodyAr": "اجمع قيم الاستبدال التي أدخلتها لغرفة لترى تكلفة إعادة تأثيثها.",
+   "inputs": [
+    {
+     "id": "a",
+     "labelEn": "Item 1",
+     "labelAr": "الغرض 1",
+     "type": "number"
+    },
+    {
+     "id": "b",
+     "labelEn": "Item 2",
+     "labelAr": "الغرض 2",
+     "type": "number"
+    },
+    {
+     "id": "c",
+     "labelEn": "Item 3",
+     "labelAr": "الغرض 3",
+     "type": "number"
+    }
+   ],
+   "formula": "sum",
+   "resultLabelEn": "Room total",
+   "resultLabelAr": "إجمالي الغرفة",
+   "unit": "money",
+   "noteEn": "",
+   "noteAr": ""
+  },
+  {
+   "id": "claim",
+   "titleEn": "What a claim pays",
+   "titleAr": "ما تدفعه المطالبة",
+   "bodyEn": "The covered value minus the excess on your policy. Check the policy for the excess and for any cap.",
+   "bodyAr": "القيمة المشمولة ناقص مبلغ التحمل في بوليصتك. راجع البوليصة لمعرفة التحمل وأي سقف.",
+   "inputs": [
+    {
+     "id": "covered",
+     "labelEn": "Covered value",
+     "labelAr": "القيمة المشمولة",
+     "type": "number"
+    },
+    {
+     "id": "excess",
+     "labelEn": "Policy excess",
+     "labelAr": "مبلغ التحمل",
+     "type": "number"
+    }
+   ],
+   "formula": "subtract",
+   "resultLabelEn": "Expected payout",
+   "resultLabelAr": "المتوقع دفعه",
+   "unit": "money",
+   "noteEn": "An estimate to plan with, not a settlement figure.",
+   "noteAr": "تقدير للتخطيط، وليس مبلغ تسوية."
+  },
+  {
+   "id": "depreciation",
+   "titleEn": "Depreciated value",
+   "titleAr": "القيمة بعد الاستهلاك",
+   "bodyEn": "Some policies pay replacement cost, others pay what the item was worth. This shows the second number at a yearly percentage.",
+   "bodyAr": "بعض البوليصات تدفع تكلفة الاستبدال وأخرى تدفع قيمة الغرض. هذا يظهر الرقم الثاني بنسبة سنوية.",
+   "inputs": [
+    {
+     "id": "price",
+     "labelEn": "Original price",
+     "labelAr": "السعر الأصلي",
+     "type": "number"
+    },
+    {
+     "id": "pct",
+     "labelEn": "Yearly depreciation %",
+     "labelAr": "الاستهلاك السنوي %",
+     "type": "number"
+    }
+   ],
+   "formula": "percent",
+   "resultLabelEn": "Yearly loss",
+   "resultLabelAr": "الفقد السنوي",
+   "unit": "money",
+   "noteEn": "Multiply by the item's age for a rough figure.",
+   "noteAr": "اضربها في عمر الغرض لرقم تقريبي."
+  }
+ ],
+ "strings": {
+  "en": {
+   "intro1Title": "One room at a time",
+   "intro1Body": "Start with the room you are sitting in. Ten items is a real inventory and it beats a plan to do the whole house.",
+   "intro2Title": "The receipt is the argument",
+   "intro2Body": "Photo, serial number, price and warranty date on the same entry, so nothing has to be reconstructed later.",
+   "intro3Title": "A claim pack when you need it",
+   "intro3Body": "Export the whole inventory as a PDF with values and dates, ready for an insurer or a police report.",
+   "tabSignature": "Room map",
+   "roomMap": "Room map",
+   "roomMapBody": "What each room holds and what it would cost to refill it.",
+   "insuredValue": "Replacement value",
+   "buildClaim": "Build a claim",
+   "claimTitle": "Claim builder",
+   "claimBody": "Tick what was lost. The app adds the replacement values and takes off your policy excess.",
+   "claimedValue": "Claimed value",
+   "claimedItems": "Items",
+   "policyExcess": "Policy excess",
+   "expectedPayout": "Expected payout",
+   "tickWhatWasLost": "What was lost",
+   "claimHint": "An estimate to plan with. The insurer's assessor decides the settlement, and the room map plus photos is what you hand them.",
+   "tabRecords": "Items",
+   "tabTools": "Claim",
+   "tabSettings": "Settings",
+   "kickerShort": "Home vault",
+   "itemOne": "{n} item"
+  },
+  "ar": {
+   "intro1Title": "غرفة واحدة في كل مرة",
+   "intro1Body": "ابدأ بالغرفة التي تجلس فيها. عشرة أغراض جرد حقيقي وأفضل من خطة لجرد البيت كله.",
+   "intro2Title": "الإيصال هو الحجة",
+   "intro2Body": "صورة ورقم تسلسلي وسعر وتاريخ ضمان في قيد واحد، فلا يُعاد بناء شيء لاحقاً.",
+   "intro3Title": "ملف مطالبة حين تحتاجه",
+   "intro3Body": "صدّر الجرد كاملاً PDF بالقيم والتواريخ، جاهزاً لشركة التأمين أو محضر الشرطة.",
+   "tabSignature": "خريطة الغرف",
+   "roomMap": "خريطة الغرف",
+   "roomMapBody": "ما تحويه كل غرفة وتكلفة إعادة تعبئتها.",
+   "insuredValue": "قيمة الاستبدال",
+   "buildClaim": "أنشئ مطالبة",
+   "claimTitle": "بناء المطالبة",
+   "claimBody": "حدد ما فُقد. يجمع التطبيق قيم الاستبدال ويخصم مبلغ التحمل.",
+   "claimedValue": "القيمة المطالب بها",
+   "claimedItems": "أغراض",
+   "policyExcess": "مبلغ التحمل",
+   "expectedPayout": "المتوقع دفعه",
+   "tickWhatWasLost": "ما فُقد",
+   "claimHint": "تقدير للتخطيط. مُقدّر شركة التأمين يحدد التسوية، وخريطة الغرف والصور هي ما تسلمه لهم.",
+   "tabRecords": "الأغراض",
+   "tabTools": "المطالبة",
+   "tabSettings": "الإعدادات",
+   "kickerShort": "خزنة المنزل",
+   "itemOne": "{n} غرض"
+  }
+ },
+ "nav": [
+  "signature",
+  "records",
+  "tools",
+  "settings"
+ ],
+ "signatureIcon": "map",
+ "example": [
+  {
+   "item": "Passport",
+   "room": "Study",
+   "category": "documents",
+   "value": 0,
+   "purchased": "2026-01-10",
+   "warranty": "2031-04-02"
+  },
+  {
+   "item": "Laptop",
+   "room": "Study",
+   "category": "electronics",
+   "value": 38000,
+   "purchased": "2025-02-20",
+   "warranty": "2027-02-20"
+  },
+  {
+   "item": "Wedding rings",
+   "room": "Bedroom",
+   "category": "valuables",
+   "value": 30000,
+   "purchased": "2018-04-01",
+   "warranty": ""
+  },
+  {
+   "item": "Sofa",
+   "room": "Living room",
+   "category": "furniture",
+   "value": 19000,
+   "purchased": "2021-05-05",
+   "warranty": ""
+  },
+  {
+   "item": "Boiler",
+   "room": "Kitchen",
+   "category": "appliance",
+   "value": 24000,
+   "purchased": "2023-09-14",
+   "warranty": "2026-09-14"
+  }
+ ]
+}

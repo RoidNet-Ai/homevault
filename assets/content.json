@@ -1,0 +1,840 @@
+{
+ "chapters": [
+  {
+   "id": "start",
+   "titleEn": "Start where you are sitting",
+   "titleAr": "ابدأ من حيث تجلس",
+   "subtitleEn": "A finished room is worth more than a plan for the whole house.",
+   "subtitleAr": "غرفة منجزة أفضل من خطة للبيت كله.",
+   "items": [
+    {
+     "id": "a1",
+     "titleEn": "Do one room tonight",
+     "titleAr": "أنجز غرفة الليلة",
+     "bodyEn": "The living room holds the television, the sofa and the things you would actually claim. Twenty minutes there is a usable inventory.",
+     "bodyAr": "الصالة تحوي التلفاز والأريكة وما ستطالب به فعلاً. عشرون دقيقة فيها جرد صالح للاستخدام.",
+     "tasks": [
+      {
+       "id": "a1t1",
+       "en": "Pick the first room",
+       "ar": "اختر الغرفة الأولى"
+      },
+      {
+       "id": "a1t2",
+       "en": "Add five items",
+       "ar": "أضف خمسة أغراض"
+      },
+      {
+       "id": "a1t3",
+       "en": "Photograph each one",
+       "ar": "صوّر كل غرض"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "titleEn": "Write the replacement value, not the price you paid",
+     "titleAr": "اكتب قيمة الاستبدال لا سعر الشراء",
+     "bodyEn": "A sofa bought six years ago is replaced at today's price. Insurance settles on what it costs to put the item back, so that is the number worth recording.",
+     "bodyAr": "أريكة اشتريتها قبل ست سنوات تُستبدل بسعر اليوم. التأمين يسوّي على تكلفة إعادة الغرض، فهذا هو الرقم الجدير بالتسجيل.",
+     "tasks": [
+      {
+       "id": "a2t1",
+       "en": "Check today's price for each item",
+       "ar": "تحقق من سعر اليوم لكل غرض"
+      },
+      {
+       "id": "a2t2",
+       "en": "Enter it as the value",
+       "ar": "أدخله كقيمة"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "titleEn": "Do the expensive room second",
+     "titleAr": "أنجز الغرفة الغالية ثانياً",
+     "bodyEn": "The kitchen and the home office usually hold the highest value per square metre. Doing them early means the total is realistic after two sessions.",
+     "bodyAr": "المطبخ والمكتب غالباً يحملان أعلى قيمة للمتر. إنجازهما مبكراً يجعل الإجمالي واقعياً بعد جلستين.",
+     "tasks": [
+      {
+       "id": "a3t1",
+       "en": "Add the kitchen appliances",
+       "ar": "أضف أجهزة المطبخ"
+      },
+      {
+       "id": "a3t2",
+       "en": "Add the computer and screens",
+       "ar": "أضف الحاسوب والشاشات"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "titleEn": "Keep going one room a week",
+     "titleAr": "استمر غرفة كل أسبوع",
+     "bodyEn": "Seven rooms is seven weeks, and at the end the whole home is covered. The app keeps the progress, so stopping does not lose the work.",
+     "bodyAr": "سبع غرف سبعة أسابيع، وفي النهاية يكون البيت كله مغطى. التطبيق يحفظ التقدم، فالتوقف لا يضيع العمل.",
+     "tasks": [
+      {
+       "id": "a4t1",
+       "en": "Schedule the next room",
+       "ar": "حدد موعد الغرفة القادمة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "titleEn": "The proof that survives",
+   "titleAr": "الدليل الذي يصمد",
+   "subtitleEn": "A photo with a date is worth more than a receipt in a drawer.",
+   "subtitleAr": "صورة بتاريخ أثمن من إيصال في درج.",
+   "items": [
+    {
+     "id": "b1",
+     "titleEn": "Photograph the item and its serial plate",
+     "titleAr": "صوّر الغرض ولوحة رقمه التسلسلي",
+     "bodyEn": "Two photos per item: the whole thing, and the label with the model and serial. The second one is what proves ownership when the first is not enough.",
+     "bodyAr": "صورتان لكل غرض: الغرض كاملاً، والملصق بالطراز والرقم التسلسلي. الثانية هي ما يثبت الملكية حين لا تكفي الأولى.",
+     "tasks": [
+      {
+       "id": "b1t1",
+       "en": "Photograph the item",
+       "ar": "صوّر الغرض"
+      },
+      {
+       "id": "b1t2",
+       "en": "Photograph the serial plate",
+       "ar": "صوّر لوحة الرقم التسلسلي"
+      },
+      {
+       "id": "b1t3",
+       "en": "Type the serial in",
+       "ar": "اكتب الرقم التسلسلي"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "titleEn": "Photograph the receipt while it is readable",
+     "titleAr": "صوّر الإيصال وهو مقروء",
+     "bodyEn": "Thermal receipts fade to blank paper within a couple of years. A photo taken now is the only version that will still exist when you need it.",
+     "bodyAr": "الإيصالات الحرارية تبهت إلى ورق أبيض خلال سنوات قليلة. الصورة الملتقطة الآن هي النسخة الوحيدة التي ستبقى عند الحاجة.",
+     "tasks": [
+      {
+       "id": "b2t1",
+       "en": "Photograph the receipts you still have",
+       "ar": "صوّر الإيصالات التي لديك"
+      },
+      {
+       "id": "b2t2",
+       "en": "Attach each to its item",
+       "ar": "أرفق كل إيصال بغرضه"
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "titleEn": "Do a video walkthrough once a year",
+     "titleAr": "صوّر فيديو للبيت مرة في السنة",
+     "bodyEn": "A slow walk through every room, narrating what you see, is the fastest way to prove what was there. Keep it outside the phone as well.",
+     "bodyAr": "مرور بطيء على كل غرفة مع وصف ما تراه هو أسرع طريقة لإثبات ما كان موجوداً. احفظه خارج الهاتف أيضاً.",
+     "tasks": [
+      {
+       "id": "b3t1",
+       "en": "Record the walkthrough",
+       "ar": "سجّل الفيديو"
+      },
+      {
+       "id": "b3t2",
+       "en": "Save a copy elsewhere",
+       "ar": "احفظ نسخة في مكان آخر"
+      }
+     ]
+    },
+    {
+     "id": "b4",
+     "titleEn": "Write down what a photo cannot show",
+     "titleAr": "اكتب ما لا تُظهره الصورة",
+     "bodyEn": "Where the jewellery came from, who gave it, when the watch was serviced. Notes turn a picture of a ring into a documented item.",
+     "bodyAr": "من أين جاءت المجوهرات، ومن أهداها، ومتى صينت الساعة. الملاحظات تحول صورة خاتم إلى غرض موثق.",
+     "tasks": [
+      {
+       "id": "b4t1",
+       "en": "Add notes to the high-value items",
+       "ar": "أضف ملاحظات للأغراض عالية القيمة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warranty",
+   "titleEn": "Warranties and dates",
+   "titleAr": "الضمانات والتواريخ",
+   "subtitleEn": "A warranty you cannot find is a warranty you do not have.",
+   "subtitleAr": "ضمان لا تجده هو ضمان لا تملكه.",
+   "items": [
+    {
+     "id": "c1",
+     "titleEn": "Enter the warranty end date",
+     "titleAr": "أدخل تاريخ نهاية الضمان",
+     "bodyEn": "The app shows what is ending soon, which is when an extended warranty is still worth buying and when a failing appliance is still free to fix.",
+     "bodyAr": "التطبيق يعرض ما ينتهي قريباً، وهو وقت ما يزال فيه الضمان الممتد جديراً بالشراء وإصلاح الجهاز المعطل مجانياً.",
+     "tasks": [
+      {
+       "id": "c1t1",
+       "en": "Add warranty dates",
+       "ar": "أضف تواريخ الضمان"
+      },
+      {
+       "id": "c1t2",
+       "en": "Check what ends this year",
+       "ar": "تحقق مما ينتهي هذه السنة"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "titleEn": "Keep the purchase date as well",
+     "titleAr": "احفظ تاريخ الشراء أيضاً",
+     "bodyEn": "Warranty periods run from purchase, and some run from manufacture. The purchase date is the one you can prove.",
+     "bodyAr": "مدد الضمان تبدأ من الشراء، وبعضها من التصنيع. تاريخ الشراء هو ما تستطيع إثباته.",
+     "tasks": [
+      {
+       "id": "c2t1",
+       "en": "Add purchase dates",
+       "ar": "أضف تواريخ الشراء"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "titleEn": "Note what the warranty excludes",
+     "titleAr": "دوّن ما يستثنيه الضمان",
+     "bodyEn": "Water damage, accidental breakage and normal wear are usually outside it. Knowing that before the repair saves an argument at the counter.",
+     "bodyAr": "أضرار الماء والكسر العارض والاستهلاك الطبيعي عادةً خارج الضمان. معرفة ذلك قبل الإصلاح توفر جدالاً عند المحل.",
+     "tasks": [
+      {
+       "id": "c3t1",
+       "en": "Read one warranty and note exclusions",
+       "ar": "اقرأ ضماناً ودوّن الاستثناءات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claim",
+   "titleEn": "Building the claim pack",
+   "titleAr": "بناء ملف المطالبة",
+   "subtitleEn": "The list you made before the loss is the claim you can make after it.",
+   "subtitleAr": "القائمة التي أعددتها قبل الخسارة هي المطالبة التي تستطيعها بعدها.",
+   "items": [
+    {
+     "id": "d1",
+     "titleEn": "Export the inventory before you need it",
+     "titleAr": "صدّر الجرد قبل الحاجة إليه",
+     "bodyEn": "A PDF of everything, with values and dates, kept somewhere outside the home. If the phone is lost in the same event, the file still exists.",
+     "bodyAr": "ملف PDF بكل شيء، بالقيم والتواريخ، محفوظ خارج المنزل. إن فُقد الهاتف في الحادثة نفسها يبقى الملف موجوداً.",
+     "tasks": [
+      {
+       "id": "d1t1",
+       "en": "Export the PDF",
+       "ar": "صدّر PDF"
+      },
+      {
+       "id": "d1t2",
+       "en": "Save it outside the home",
+       "ar": "احفظه خارج المنزل"
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "titleEn": "Read the policy before the emergency",
+     "titleAr": "اقرأ البوليصة قبل الطارئ",
+     "bodyEn": "The excess, the per-item cap and the total limit decide what a claim is worth. Ten minutes with the policy now is worth more than an hour on the phone later.",
+     "bodyAr": "مبلغ التحمل وسقف الغرض والحد الإجمالي تحدد قيمة المطالبة. عشر دقائق مع البوليصة الآن أثمن من ساعة على الهاتف لاحقاً.",
+     "tasks": [
+      {
+       "id": "d2t1",
+       "en": "Find the excess and the caps",
+       "ar": "اعرف التحمل والسقوف"
+      },
+      {
+       "id": "d2t2",
+       "en": "Write them in a note",
+       "ar": "اكتبها في ملاحظة"
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "titleEn": "Report the loss quickly and in writing",
+     "titleAr": "أبلغ عن الخسارة سريعاً وكتابةً",
+     "bodyEn": "Most policies set a reporting window. A short written notice with the date and a first list protects the claim while you finish the details.",
+     "bodyAr": "معظم البوليصات تحدد مهلة للإبلاغ. إشعار مكتوب قصير بالتاريخ وقائمة أولية يحمي المطالبة أثناء إكمال التفاصيل.",
+     "tasks": [
+      {
+       "id": "d3t1",
+       "en": "Send the first notice",
+       "ar": "أرسل الإشعار الأول"
+      },
+      {
+       "id": "d3t2",
+       "en": "Keep the reference number",
+       "ar": "احفظ رقم المطالبة"
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "titleEn": "Photograph the damage before you clean up",
+     "titleAr": "صوّر الضرر قبل التنظيف",
+     "bodyEn": "Cleaning is the first instinct and the fastest way to lose evidence. Photograph everything, wide and close, then start.",
+     "bodyAr": "التنظيف أول ما يخطر وهو أسرع طريق لفقدان الدليل. صوّر كل شيء واسعاً وقريباً ثم ابدأ.",
+     "tasks": [
+      {
+       "id": "d4t1",
+       "en": "Photograph before cleaning",
+       "ar": "صوّر قبل التنظيف"
+      }
+     ]
+    },
+    {
+     "id": "d5",
+     "titleEn": "Keep a purchase list for the assessor",
+     "titleAr": "جهّز قائمة شراء للمُقدّر",
+     "bodyEn": "The assessor wants item, age, value and proof in one place. That is exactly the export, which is why the inventory was worth making.",
+     "bodyAr": "المُقدّر يريد الغرض والعمر والقيمة والدليل في مكان واحد. هذا هو التصدير نفسه، ولهذا كان الجرد جديراً بالعمل.",
+     "tasks": [
+      {
+       "id": "d5t1",
+       "en": "Export the pack for the assessor",
+       "ar": "صدّر الملف للمُقدّر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keep",
+   "titleEn": "Keeping it current",
+   "titleAr": "إبقاء الجرد محدثاً",
+   "subtitleEn": "Ten minutes after a big purchase keeps the whole thing honest.",
+   "subtitleAr": "عشر دقائق بعد كل شراء كبير تُبقي الجرد صادقاً.",
+   "items": [
+    {
+     "id": "e1",
+     "titleEn": "Add the item the day it arrives",
+     "titleAr": "أضف الغرض يوم وصوله",
+     "bodyEn": "The box is open, the receipt is in your hand, and the serial is readable. This is the easiest moment it will ever be.",
+     "bodyAr": "الصندوق مفتوح والإيصال في يدك والرقم التسلسلي مقروء. هذه أسهل لحظة ستجدها.",
+     "tasks": [
+      {
+       "id": "e1t1",
+       "en": "Add the new item",
+       "ar": "أضف الغرض الجديد"
+      },
+      {
+       "id": "e1t2",
+       "en": "Attach the receipt",
+       "ar": "أرفق الإيصال"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "titleEn": "Remove what you sold or gave away",
+     "titleAr": "احذف ما بعته أو أهديته",
+     "bodyEn": "An inventory with things you no longer own is a claim that gets questioned. Delete or note the removal the same week.",
+     "bodyAr": "جرد فيه أغراض لم تعد تملكها مطالبة تُشكَّك. احذف أو دوّن الإخراج في الأسبوع نفسه.",
+     "tasks": [
+      {
+       "id": "e2t1",
+       "en": "Remove the sold items",
+       "ar": "احذف الأغراض المباعة"
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "titleEn": "Re-check values once a year",
+     "titleAr": "راجع القيم مرة في السنة",
+     "bodyEn": "Prices move and policies have limits. One yearly pass over the expensive items keeps the total close to what replacement would actually cost.",
+     "bodyAr": "الأسعار تتغير وللبوليصات سقوف. مرور سنوي على الأغراض الغالية يبقي الإجمالي قريباً من تكلفة الاستبدال الفعلية.",
+     "tasks": [
+      {
+       "id": "e3t1",
+       "en": "Update the top ten values",
+       "ar": "حدّث أعلى عشر قيم"
+      }
+     ]
+    },
+    {
+     "id": "e4",
+     "titleEn": "Back up the vault",
+     "titleAr": "خذ نسخة من الخزنة",
+     "bodyEn": "The inventory lives on this phone. A backup file kept outside it is what makes the work survive a lost or broken device.",
+     "bodyAr": "الجرد على هذا الهاتف. ملف نسخة احتياطية محفوظ خارجه هو ما يُبقي العمل بعد فقدان الجهاز أو تعطله.",
+     "tasks": [
+      {
+       "id": "e4t1",
+       "en": "Save a backup",
+       "ar": "احفظ نسخة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catalogs",
+   "titleEn": "Room by room: the catalog",
+   "titleAr": "غرفة بغرفة: الكتالوج",
+   "subtitleEn": "Seven rooms, the things people forget, and the order that takes one evening each.",
+   "subtitleAr": "سبع غرف، وما ينساه الناس، وترتيب يستغرق مساءً لكل غرفة.",
+   "items": [
+    {
+     "id": "cat-living",
+     "titleEn": "Living room: what to record",
+     "titleAr": "الصالة: ما يجب تسجيله",
+     "bodyEn": "The room with the most value per square metre in most homes, and the easiest to photograph in one pass.",
+     "bodyAr": "الغرفة الأعلى قيمة للمتر في معظم البيوت، والأسهل تصويراً في مرور واحد.",
+     "tasks": [
+      {
+       "id": "cat-living-1",
+       "en": "The television, with its serial",
+       "ar": "التلفاز برقمه التسلسلي"
+      },
+      {
+       "id": "cat-living-2",
+       "en": "Sofa and armchairs",
+       "ar": "الأريكة والكراسي"
+      },
+      {
+       "id": "cat-living-3",
+       "en": "Rug and curtains",
+       "ar": "السجادة والستائر"
+      },
+      {
+       "id": "cat-living-4",
+       "en": "Soundbar, speakers or console",
+       "ar": "مكبر الصوت أو جهاز الألعاب"
+      },
+      {
+       "id": "cat-living-5",
+       "en": "Shelving and the books on it",
+       "ar": "الرفوف والكتب عليها"
+      },
+      {
+       "id": "cat-living-6",
+       "en": "Anything decorative worth naming",
+       "ar": "أي قطعة زينة تستحق التسمية"
+      }
+     ]
+    },
+    {
+     "id": "cat-kitchen",
+     "titleEn": "Kitchen: what to record",
+     "titleAr": "المطبخ: ما يجب تسجيله",
+     "bodyEn": "Appliances are the expensive part and the ones with a model plate. Photograph the plate, not just the front.",
+     "bodyAr": "الأجهزة هي الجزء الغالي وهي التي تحمل لوحة طراز. صوّر اللوحة لا الواجهة فقط.",
+     "tasks": [
+      {
+       "id": "cat-kitchen-1",
+       "en": "Fridge and freezer",
+       "ar": "الثلاجة والمجمد"
+      },
+      {
+       "id": "cat-kitchen-2",
+       "en": "Oven and hob",
+       "ar": "الفرن والموقد"
+      },
+      {
+       "id": "cat-kitchen-3",
+       "en": "Dishwasher",
+       "ar": "غسالة الأطباق"
+      },
+      {
+       "id": "cat-kitchen-4",
+       "en": "Microwave",
+       "ar": "المايكروويف"
+      },
+      {
+       "id": "cat-kitchen-5",
+       "en": "Small appliances you would replace",
+       "ar": "الأجهزة الصغيرة التي ستستبدلها"
+      },
+      {
+       "id": "cat-kitchen-6",
+       "en": "Pots, pans and the crockery set",
+       "ar": "القدور والأواني الطقم"
+      }
+     ]
+    },
+    {
+     "id": "cat-bedroom",
+     "titleEn": "Bedroom: what to record",
+     "titleAr": "غرفة النوم: ما يجب تسجيله",
+     "bodyEn": "Clothing and bedding add up to more than people expect. Count them in bulk, then itemise anything expensive.",
+     "bodyAr": "الملابس والفراش يبلغان أكثر مما يتوقع الناس. احسبهما بالإجمالي ثم افصل ما هو غالٍ.",
+     "tasks": [
+      {
+       "id": "cat-bedroom-1",
+       "en": "Beds and mattresses",
+       "ar": "الأسرّة والمراتب"
+      },
+      {
+       "id": "cat-bedroom-2",
+       "en": "Wardrobes and dresser",
+       "ar": "الخزائن والتسريحة"
+      },
+      {
+       "id": "cat-bedroom-3",
+       "en": "Bedding and towels in bulk",
+       "ar": "الفراش والمناشف بالإجمالي"
+      },
+      {
+       "id": "cat-bedroom-4",
+       "en": "Clothing, as one estimated total",
+       "ar": "الملابس كإجمالي تقديري"
+      },
+      {
+       "id": "cat-bedroom-5",
+       "en": "Jewellery and watches, itemised",
+       "ar": "المجوهرات والساعات، مفردة"
+      },
+      {
+       "id": "cat-bedroom-6",
+       "en": "Any safe and what is in it",
+       "ar": "أي خزنة وما بداخلها"
+      }
+     ]
+    },
+    {
+     "id": "cat-bath",
+     "titleEn": "Bathroom: what to record",
+     "titleAr": "الحمام: ما يجب تسجيله",
+     "bodyEn": "Small room, but the water heater and the laundry appliances often live here.",
+     "bodyAr": "غرفة صغيرة، لكن سخان الماء وأجهزة الغسيل غالباً هنا.",
+     "tasks": [
+      {
+       "id": "cat-bath-1",
+       "en": "Washing machine",
+       "ar": "الغسالة"
+      },
+      {
+       "id": "cat-bath-2",
+       "en": "Dryer",
+       "ar": "المجفف"
+      },
+      {
+       "id": "cat-bath-3",
+       "en": "Water heater",
+       "ar": "سخان الماء"
+      },
+      {
+       "id": "cat-bath-4",
+       "en": "Fixtures you paid for yourself",
+       "ar": "التجهيزات التي دفعت ثمنها"
+      },
+      {
+       "id": "cat-bath-5",
+       "en": "Cabinets and mirrors",
+       "ar": "الخزائن والمرايا"
+      },
+      {
+       "id": "cat-bath-6",
+       "en": "Medical devices kept here",
+       "ar": "الأجهزة الطبية المحفوظة هنا"
+      }
+     ]
+    },
+    {
+     "id": "cat-office",
+     "titleEn": "Home office: what to record",
+     "titleAr": "المكتب: ما يجب تسجيله",
+     "bodyEn": "Work equipment is often the most valuable and the least documented. Note what is yours and what the employer owns.",
+     "bodyAr": "أجهزة العمل غالباً الأغلى والأقل توثيقاً. دوّن ما هو لك وما يملكه صاحب العمل.",
+     "tasks": [
+      {
+       "id": "cat-office-1",
+       "en": "Computer and laptop",
+       "ar": "الحاسوب والحاسوب المحمول"
+      },
+      {
+       "id": "cat-office-2",
+       "en": "Monitors",
+       "ar": "الشاشات"
+      },
+      {
+       "id": "cat-office-3",
+       "en": "Printer and scanner",
+       "ar": "الطابعة والماسح"
+      },
+      {
+       "id": "cat-office-4",
+       "en": "Desk and chair",
+       "ar": "المكتب والكرسي"
+      },
+      {
+       "id": "cat-office-5",
+       "en": "Camera or audio gear",
+       "ar": "أجهزة التصوير أو الصوت"
+      },
+      {
+       "id": "cat-office-6",
+       "en": "External drives, and what is on them",
+       "ar": "الأقراص الخارجية وما عليها"
+      }
+     ]
+    },
+    {
+     "id": "cat-storage",
+     "titleEn": "Storage and cupboards: what to record",
+     "titleAr": "المخزن والخزائن: ما يجب تسجيله",
+     "bodyEn": "The room nobody inventories, and where the seasonal and the sentimental live.",
+     "bodyAr": "الغرفة التي لا يجردها أحد، وفيها الموسمي والعاطفي.",
+     "tasks": [
+      {
+       "id": "cat-storage-1",
+       "en": "Seasonal decorations",
+       "ar": "زينة المواسم"
+      },
+      {
+       "id": "cat-storage-2",
+       "en": "Tools",
+       "ar": "الأدوات"
+      },
+      {
+       "id": "cat-storage-3",
+       "en": "Luggage",
+       "ar": "حقائب السفر"
+      },
+      {
+       "id": "cat-storage-4",
+       "en": "Sports and camping equipment",
+       "ar": "معدات الرياضة والتخييم"
+      },
+      {
+       "id": "cat-storage-5",
+       "en": "Spare furniture",
+       "ar": "الأثاث الاحتياطي"
+      },
+      {
+       "id": "cat-storage-6",
+       "en": "Archive boxes, and what is in them",
+       "ar": "صناديق الأرشيف وما بداخلها"
+      }
+     ]
+    },
+    {
+     "id": "cat-outdoor",
+     "titleEn": "Outdoor and garden: what to record",
+     "titleAr": "الخارج والحديقة: ما يجب تسجيله",
+     "bodyEn": "Bikes and mowers disappear from sheds and gardens more often than anything inside the house.",
+     "bodyAr": "الدراجات والجزازات تختفي من السقائف والحدائق أكثر من أي شيء داخل البيت.",
+     "tasks": [
+      {
+       "id": "cat-outdoor-1",
+       "en": "Bicycles, with frame numbers",
+       "ar": "الدراجات بأرقام إطاراتها"
+      },
+      {
+       "id": "cat-outdoor-2",
+       "en": "Mower and garden tools",
+       "ar": "الجزازة وأدوات الحديقة"
+      },
+      {
+       "id": "cat-outdoor-3",
+       "en": "Patio furniture",
+       "ar": "أثاث الحديقة"
+      },
+      {
+       "id": "cat-outdoor-4",
+       "en": "Barbecue",
+       "ar": "الشواية"
+      },
+      {
+       "id": "cat-outdoor-5",
+       "en": "Children's play equipment",
+       "ar": "معدات لعب الأطفال"
+      },
+      {
+       "id": "cat-outdoor-6",
+       "en": "Security cameras",
+       "ar": "كاميرات المراقبة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insurer",
+   "titleEn": "What an insurer actually asks for",
+   "titleAr": "ما تطلبه شركة التأمين فعلاً",
+   "subtitleEn": "Four kinds of proof, and the one most people cannot produce.",
+   "subtitleAr": "أربعة أنواع من الدليل، وأكثرها تعذراً على الناس.",
+   "items": [
+    {
+     "id": "ins-1",
+     "titleEn": "Proof that you owned it",
+     "titleAr": "إثبات أنك تملكته",
+     "bodyEn": "A receipt, a bank line, a photo of the item in your home, or a serial number on a document. Any two of those together are usually enough; a photo of a thing in a shop is not.",
+     "bodyAr": "إيصال أو حركة بنكية أو صورة للغرض في بيتك أو رقم تسلسلي في وثيقة. أي اثنين منها معاً يكفيان عادةً؛ وصورة الغرض في محل لا تكفي.",
+     "tasks": [
+      {
+       "id": "ins-1-1",
+       "en": "Attach the receipt where you have one",
+       "ar": "أرفق الإيصال حيث يوجد"
+      },
+      {
+       "id": "ins-1-2",
+       "en": "Add a photo of the item at home",
+       "ar": "أضف صورة للغرض في البيت"
+      }
+     ]
+    },
+    {
+     "id": "ins-2",
+     "titleEn": "Proof of what it costs to replace",
+     "titleAr": "إثبات تكلفة الاستبدال",
+     "bodyEn": "A current price for the same or the nearest equivalent model. A screenshot of a shop page taken this year is better evidence than the price you remember paying.",
+     "bodyAr": "سعر حالي للطراز نفسه أو أقرب مكافئ. لقطة صفحة متجر هذا العام دليل أفضل من السعر الذي تتذكر دفعه.",
+     "tasks": [
+      {
+       "id": "ins-2-1",
+       "en": "Save a current price for the big items",
+       "ar": "احفظ سعراً حالياً للأغراض الكبيرة"
+      }
+     ]
+    },
+    {
+     "id": "ins-3",
+     "titleEn": "Proof of the loss",
+     "titleAr": "إثبات الخسارة",
+     "bodyEn": "Photos before and after, a fire or police report number, and the date. The report number is the field people forget and then have to request again.",
+     "bodyAr": "صور قبل وبعد، ورقم محضر إطفاء أو شرطة، والتاريخ. رقم المحضر هو الحقل الذي يُنسى ثم يُطلب مرة أخرى.",
+     "tasks": [
+      {
+       "id": "ins-3-1",
+       "en": "Note where the reports come from",
+       "ar": "دوّن من تصدر المحاضر"
+      }
+     ]
+    },
+    {
+     "id": "ins-4",
+     "titleEn": "The excess and the caps",
+     "titleAr": "التحمل والسقوف",
+     "bodyEn": "Most policies have an excess per claim, a cap per item and a total limit. Below the excess, a claim costs you more than it pays.",
+     "bodyAr": "معظم البوالص لها تحمل لكل مطالبة وسقف لكل غرض وحد إجمالي. تحت التحمل تكلفك المطالبة أكثر مما تدفع.",
+     "tasks": [
+      {
+       "id": "ins-4-1",
+       "en": "Write the excess in a note",
+       "ar": "اكتب التحمل في ملاحظة"
+      },
+      {
+       "id": "ins-4-2",
+       "en": "Write the per-item cap",
+       "ar": "اكتب سقف الغرض"
+      }
+     ]
+    },
+    {
+     "id": "ins-5",
+     "titleEn": "The reporting deadline",
+     "titleAr": "مهلة الإبلاغ",
+     "bodyEn": "Policies set a window, sometimes days. The date belongs in the binder before anything happens, not after.",
+     "bodyAr": "البوالص تحدد مهلة، أحياناً بالأيام. التاريخ مكانه في الملف قبل أن يحدث شيء، لا بعده.",
+     "tasks": [
+      {
+       "id": "ins-5-1",
+       "en": "Find the deadline",
+       "ar": "اعرف المهلة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "highvalue",
+   "titleEn": "High-value items",
+   "titleAr": "الأغراض عالية القيمة",
+   "subtitleEn": "The five categories where a blanket policy quietly runs out.",
+   "subtitleAr": "خمس فئات تنتهي عندها البوليصة العامة بصمت.",
+   "items": [
+    {
+     "id": "hv-1",
+     "titleEn": "Jewellery and watches",
+     "titleAr": "المجوهرات والساعات",
+     "bodyEn": "Usually capped per item unless listed separately. Photograph each piece on a plain surface with something for scale, and keep the valuation.",
+     "bodyAr": "عادةً مسقوفة لكل قطعة ما لم تُدرج منفصلة. صوّر كل قطعة على سطح بسيط مع شيء للمقياس، واحفظ التقييم.",
+     "tasks": [
+      {
+       "id": "hv-1-1",
+       "en": "Photograph each piece",
+       "ar": "صوّر كل قطعة"
+      },
+      {
+       "id": "hv-1-2",
+       "en": "Record the valuation date",
+       "ar": "سجّل تاريخ التقييم"
+      }
+     ]
+    },
+    {
+     "id": "hv-2",
+     "titleEn": "Art and objects",
+     "titleAr": "الفن والمقتنيات",
+     "bodyEn": "Provenance and a valuation matter more than a photo. If you bought it from a gallery, the invoice is the record.",
+     "bodyAr": "المصدر والتقييم أهم من الصورة. إن اشتريتها من صالة فالفاتورة هي السجل.",
+     "tasks": [
+      {
+       "id": "hv-2-1",
+       "en": "Add the gallery invoice",
+       "ar": "أضف فاتورة الصالة"
+      }
+     ]
+    },
+    {
+     "id": "hv-3",
+     "titleEn": "Tools of your trade",
+     "titleAr": "أدوات مهنتك",
+     "bodyEn": "Equipment you use for work is sometimes excluded from home cover. Check the policy wording before assuming it is inside.",
+     "bodyAr": "المعدات المستخدمة للعمل قد تُستثنى من تغطية المنزل. راجع نص البوليصة قبل افتراض الشمول.",
+     "tasks": [
+      {
+       "id": "hv-3-1",
+       "en": "Check the work-equipment exclusion",
+       "ar": "تحقق من استثناء معدات العمل"
+      }
+     ]
+    },
+    {
+     "id": "hv-4",
+     "titleEn": "Bicycles and outdoor gear",
+     "titleAr": "الدراجات ومعدات الخارج",
+     "bodyEn": "Often covered away from home only if named. The frame number is the identifier that gets a stolen bike back.",
+     "bodyAr": "غالباً مشمولة خارج المنزل فقط إذا ذُكرت. رقم الإطار هو المعرّف الذي يعيد الدراجة المسروقة.",
+     "tasks": [
+      {
+       "id": "hv-4-1",
+       "en": "Record each frame number",
+       "ar": "سجّل رقم كل إطار"
+      },
+      {
+       "id": "hv-4-2",
+       "en": "Check away-from-home cover",
+       "ar": "تحقق من التغطية خارج المنزل"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

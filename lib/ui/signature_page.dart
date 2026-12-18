@@ -1,0 +1,351 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../app.dart';
+import '../core/theme.dart';
+import '../data/store.dart';
+import '../ui/record_editor.dart';
+import '../ui/widgets.dart';
+
+/// The room map: what each room holds and what it is worth, as bars, because
+/// the value of a home is not spread evenly through it.
+class SignaturePage extends StatelessWidget {
+  const SignaturePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppScope.of(context);
+    final s = c.strings;
+    final theme = Theme.of(context);
+    final p = Palette.of(c.spec, theme.brightness);
+    final arabic = c.arabic;
+
+    final roomField = c.spec.record.groupField;
+    final rooms = <String, List<Map<String, dynamic>>>{};
+    for (final r in c.records) {
+      final raw = '${r[roomField] ?? ''}'.trim();
+      var label = raw;
+      if (raw.isNotEmpty) {
+        final field = c.spec.field(roomField);
+        if (field != null && field.isChoice) {
+          for (final option in field.options) {
+            if (option.id == raw) label = option.label(arabic);
+          }
+        }
+      } else {
+        label = s.t('none');
+      }
+      rooms.putIfAbsent(label, () => []).add(r);
+    }
+    final entries = rooms.entries.toList()
+      ..sort((a, b) {
+        final va = a.value.fold<num>(0, (sum, r) => sum + c.amountOf(r));
+        final vb = b.value.fold<num>(0, (sum, r) => sum + c.amountOf(r));
+        return vb.compareTo(va);
+      });
+    final total = c.totalAll();
+    final biggest = entries.isEmpty
+        ? 0
+        : entries.first.value.fold<num>(0, (sum, r) => sum + c.amountOf(r));
+
+    return Scaffold(
+      floatingActionButton: FloatingActionButton.extended(
+        heroTag: null,
+        onPressed: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => const RecordEditorPage()),
+        ),
+        icon: const Icon(Icons.add),
+        label: Text(s.t('addRecord')),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 18, 20, 160),
+        children: [
+          PageHeader(
+            kicker: s.t('kickerShort'),
+            title: s.t('roomMap'),
+            trailing: TextButton.icon(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ClaimPage()),
+              ),
+              icon: const Icon(Icons.assignment_outlined, size: 18),
+              label: Text(s.t('buildClaim')),
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(s.t('roomMapBody'), style: theme.textTheme.bodyMedium),
+          const SizedBox(height: 18),
+          SectionCard(
+            child: Row(
+              children: [
+                Expanded(
+                  child: Figure(
+                    value: formatAmount(total, c.currency),
+                    label: s.t('insuredValue'),
+                    size: 26,
+                  ),
+                ),
+                Expanded(
+                  child: Figure(
+                    value: '${c.records.length}',
+                    label: s.t('itemsCount', {'n': '${c.records.length}'}),
+                    size: 26,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 16),
+          if (entries.isEmpty)
+            SectionCard(
+              child: EmptyState(
+                title: s.t('homeEmptyTitle'),
+                body: s.t('homeEmptyBody'),
+                icon: Icons.inventory_2_outlined,
+              ),
+            )
+          else
+            for (final entry in entries) ...[
+              SectionCard(
+                child: InkWell(
+                  onTap: () => _openRoom(context, c, entry.key, entry.value),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(entry.key,
+                                style: theme.textTheme.titleMedium),
+                          ),
+                          Text(
+                            formatAmount(
+                              entry.value.fold<num>(
+                                  0, (sum, r) => sum + c.amountOf(r)),
+                              c.currency,
+                            ),
+                            style: theme.textTheme.titleMedium,
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 8),
+                      LayoutBuilder(
+                        builder: (context, constraints) {
+                          final value = entry.value.fold<num>(
+                              0, (sum, r) => sum + c.amountOf(r));
+                          final ratio = biggest == 0 ? 0.0 : value / biggest;
+                          return Stack(
+                            children: [
+                              Container(
+                                height: 10,
+                                decoration: BoxDecoration(
+                                  color: p.cardDeep,
+                                  borderRadius: BorderRadius.circular(6),
+                                ),
+                              ),
+                              Container(
+                                height: 10,
+                                width: constraints.maxWidth * ratio,
+                                decoration: BoxDecoration(
+                                  color: p.primary,
+                                  borderRadius: BorderRadius.circular(6),
+                                ),
+                              ),
+                            ],
+                          );
+                        },
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        s.t(entry.value.length == 1 ? 'itemOne' : 'itemsCount',
+                            {'n': '${entry.value.length}'}),
+                        style: theme.textTheme.bodySmall,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 10),
+            ],
+        ],
+      ),
+    );
+  }
+
+  Future<void> _openRoom(
+    BuildContext context,
+    AppController c,
+    String room,
+    List<Map<String, dynamic>> items,
+  ) async {
+    final s = c.strings;
+    await showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (context) => SafeArea(
+        child: SizedBox(
+          height: MediaQuery.of(context).size.height * 0.6,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
+                child: Text(room, style: Theme.of(context).textTheme.titleLarge),
+              ),
+              Expanded(
+                child: ListView(
+                  children: [
+                    for (final item in items)
+                      ListTile(
+                        title: Text('${item[c.spec.record.titleField] ?? ''}'),
+                        subtitle: Text(
+                          formatAmount(c.amountOf(item), c.currency),
+                        ),
+                        trailing: const Icon(Icons.chevron_right),
+                        onTap: () {
+                          Navigator.of(context).pop();
+                          Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => RecordEditorPage(record: item),
+                            ),
+                          );
+                        },
+                      ),
+                  ],
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+                child: FilledButton(
+                  onPressed: () => Navigator.of(context).pop(),
+                  child: Text(s.t('close')),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+
+/// The claim builder: tick what was lost, see what the policy would pay after
+/// the excess, and get a list an assessor can work from. This is the screen
+/// the app exists for, and it is why the inventory was worth making.
+class ClaimPage extends StatefulWidget {
+  const ClaimPage({super.key});
+
+  @override
+  State<ClaimPage> createState() => _ClaimPageState();
+}
+
+class _ClaimPageState extends State<ClaimPage> {
+  final Set<String> _selected = {};
+  final TextEditingController _excess = TextEditingController();
+
+  @override
+  void dispose() {
+    _excess.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppScope.of(context);
+    final s = c.strings;
+    final theme = Theme.of(context);
+    final p = Palette.of(c.spec, theme.brightness);
+
+    final items = c.sortedRecords;
+    final selected = items.where((r) => _selected.contains('${r['id']}')).toList();
+    final gross = selected.fold<num>(0, (sum, r) => sum + c.amountOf(r));
+    final excess = num.tryParse(_excess.text.trim()) ?? 0;
+    final payout = gross - excess < 0 ? 0 : gross - excess;
+
+    return Scaffold(
+      appBar: AppBar(title: Text(s.t('claimTitle'))),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
+        children: [
+          Text(s.t('claimBody'), style: theme.textTheme.bodyMedium),
+          const SizedBox(height: 14),
+          SectionCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Expanded(
+                      child: Figure(
+                        value: formatAmount(gross, c.currency),
+                        label: s.t('claimedValue'),
+                        size: 22,
+                      ),
+                    ),
+                    Expanded(
+                      child: Figure(
+                        value: '${selected.length}',
+                        label: s.t('claimedItems'),
+                        size: 22,
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                TextField(
+                  controller: _excess,
+                  keyboardType: TextInputType.number,
+                  onChanged: (_) => setState(() {}),
+                  decoration: InputDecoration(
+                    labelText: s.t('policyExcess'),
+                    prefixText: currencySymbols[c.currency],
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Container(
+                  padding: const EdgeInsets.all(14),
+                  decoration: BoxDecoration(
+                    color: p.primarySoft,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Text(s.t('expectedPayout'),
+                            style: theme.textTheme.titleMedium),
+                      ),
+                      Text(
+                        formatAmount(payout, c.currency),
+                        style: theme.textTheme.titleMedium?.copyWith(
+                          color: p.primary,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 16),
+          Text(s.t('tickWhatWasLost'), style: theme.textTheme.titleLarge),
+          const SizedBox(height: 8),
+          for (final item in items)
+            CheckboxListTile(
+              contentPadding: EdgeInsets.zero,
+              value: _selected.contains('${item['id']}'),
+              onChanged: (_) => setState(() {
+                final id = '${item['id']}';
+                if (!_selected.remove(id)) _selected.add(id);
+              }),
+              title: Text('${item[c.spec.record.titleField] ?? ''}'),
+              subtitle: Text(formatAmount(c.amountOf(item), c.currency)),
+            ),
+          const SizedBox(height: 12),
+          SectionCard(
+            child: Text(s.t('claimHint'), style: theme.textTheme.bodyMedium),
+          ),
+        ],
+      ),
+    );
+  }
+}
