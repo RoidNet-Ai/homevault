@@ -146,6 +146,14 @@
    "labelAr": "الرقم التسلسلي أو الطراز"
   },
   {
+   "id": "barcode",
+   "type": "text",
+   "labelEn": "Barcode",
+   "labelAr": "الباركود",
+   "hintEn": "The digits under the barcode, typed or pasted",
+   "hintAr": "الأرقام تحت الباركود، كتابةً أو لصقاً"
+  },
+  {
    "id": "receipt",
    "type": "photo",
    "labelEn": "Receipt photo",
@@ -356,7 +364,8 @@
    "category": "electronics",
    "value": 38000,
    "purchased": "2025-02-20",
-   "warranty": "2027-02-20"
+   "warranty": "2027-02-20",
+   "barcode": "8806098244123"
   },
   {
    "item": "Wedding rings",
@@ -380,7 +389,8 @@
    "category": "appliance",
    "value": 24000,
    "purchased": "2023-09-14",
-   "warranty": "2026-09-14"
+   "warranty": "2026-09-14",
+   "barcode": "8690856071234"
   }
  ],
  "listing": {
