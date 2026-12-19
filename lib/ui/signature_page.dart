@@ -91,7 +91,7 @@ class SignaturePage extends StatelessWidget {
                 Expanded(
                   child: Figure(
                     value: '${c.records.length}',
-                    label: s.t('itemsCount', {'n': '${c.records.length}'}),
+                    label: s.tn('itemsCount', c.records.length),
                     size: 26,
                   ),
                 ),
@@ -160,8 +160,7 @@ class SignaturePage extends StatelessWidget {
                       ),
                       const SizedBox(height: 6),
                       Text(
-                        s.t(entry.value.length == 1 ? 'itemOne' : 'itemsCount',
-                            {'n': '${entry.value.length}'}),
+                        s.tn('itemsCount', entry.value.length),
                         style: theme.textTheme.bodySmall,
                       ),
                     ],

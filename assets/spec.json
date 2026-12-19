@@ -352,15 +352,15 @@
  "example": [
   {
    "item": "Passport",
-   "room": "Study",
-   "category": "documents",
+   "room": "office",
+   "category": "other",
    "value": 0,
    "purchased": "2026-01-10",
    "warranty": "2031-04-02"
   },
   {
    "item": "Laptop",
-   "room": "Study",
+   "room": "office",
    "category": "electronics",
    "value": 38000,
    "purchased": "2025-02-20",
@@ -369,15 +369,15 @@
   },
   {
    "item": "Wedding rings",
-   "room": "Bedroom",
-   "category": "valuables",
+   "room": "bedroom",
+   "category": "jewelry",
    "value": 30000,
    "purchased": "2018-04-01",
    "warranty": ""
   },
   {
    "item": "Sofa",
-   "room": "Living room",
+   "room": "living",
    "category": "furniture",
    "value": 19000,
    "purchased": "2021-05-05",
@@ -385,7 +385,7 @@
   },
   {
    "item": "Boiler",
-   "room": "Kitchen",
+   "room": "kitchen",
    "category": "appliance",
    "value": 24000,
    "purchased": "2023-09-14",
@@ -422,5 +422,95 @@
    "No barcode or catalogue lookup that fills a value in for you."
   ]
  },
- "descriptionAr": "جرد المنزل غرفة غرفة: صور وإيصالات وأرقام تسلسلية وتواريخ ضمان وقيمة استبدال، وحزمة مطالبة تُصدَّر بعد حريق أو فيضان أو سرقة."
+ "descriptionAr": "جرد المنزل غرفة غرفة: صور وإيصالات وأرقام تسلسلية وتواريخ ضمان وقيمة استبدال، وحزمة مطالبة تُصدَّر بعد حريق أو فيضان أو سرقة.",
+ "exampleI18n": {
+  "en": [
+   {
+    "item": "Passport",
+    "room": "office",
+    "category": "other",
+    "value": 0,
+    "purchased": "2026-01-10",
+    "warranty": "2031-04-02"
+   },
+   {
+    "item": "Laptop",
+    "room": "office",
+    "category": "electronics",
+    "value": 38000,
+    "purchased": "2025-02-20",
+    "warranty": "2027-02-20",
+    "barcode": "8806098244123"
+   },
+   {
+    "item": "Wedding rings",
+    "room": "bedroom",
+    "category": "jewelry",
+    "value": 30000,
+    "purchased": "2018-04-01",
+    "warranty": ""
+   },
+   {
+    "item": "Sofa",
+    "room": "living",
+    "category": "furniture",
+    "value": 19000,
+    "purchased": "2021-05-05",
+    "warranty": ""
+   },
+   {
+    "item": "Boiler",
+    "room": "kitchen",
+    "category": "appliance",
+    "value": 24000,
+    "purchased": "2023-09-14",
+    "warranty": "2026-09-14",
+    "barcode": "8690856071234"
+   }
+  ],
+  "ar": [
+   {
+    "item": "جواز السفر",
+    "room": "office",
+    "category": "other",
+    "value": 0,
+    "purchased": "2026-01-10",
+    "warranty": "2031-04-02"
+   },
+   {
+    "item": "حاسوب محمول",
+    "room": "office",
+    "category": "electronics",
+    "value": 38000,
+    "purchased": "2025-02-20",
+    "warranty": "2027-02-20",
+    "barcode": "8806098244123"
+   },
+   {
+    "item": "خاتما الزواج",
+    "room": "bedroom",
+    "category": "jewelry",
+    "value": 30000,
+    "purchased": "2018-04-01",
+    "warranty": ""
+   },
+   {
+    "item": "أريكة",
+    "room": "living",
+    "category": "furniture",
+    "value": 19000,
+    "purchased": "2021-05-05",
+    "warranty": ""
+   },
+   {
+    "item": "سخّان الماء",
+    "room": "kitchen",
+    "category": "appliance",
+    "value": 24000,
+    "purchased": "2023-09-14",
+    "warranty": "2026-09-14",
+    "barcode": "8690856071234"
+   }
+  ]
+ }
 }
