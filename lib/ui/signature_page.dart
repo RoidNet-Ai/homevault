@@ -399,6 +399,7 @@ class _ClaimPageState extends State<ClaimPage> {
                   onChanged: (_) => setState(() {}),
                   decoration: InputDecoration(
                     labelText: s.t('policyExcess'),
+                    helperText: s.t('excessHint'),
                     prefixText: currencySymbols[c.currency],
                   ),
                 ),
@@ -416,9 +417,11 @@ class _ClaimPageState extends State<ClaimPage> {
                             style: theme.textTheme.titleMedium),
                       ),
                       Text(
-                        formatAmount(payout, c.currency),
+                        selected.isEmpty
+                            ? s.t('payoutWaiting')
+                            : formatAmount(payout, c.currency),
                         style: theme.textTheme.titleMedium?.copyWith(
-                          color: p.primary,
+                          color: selected.isEmpty ? p.inkSoft : p.primary,
                         ),
                       ),
                     ],

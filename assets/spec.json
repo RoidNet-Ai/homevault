@@ -286,7 +286,9 @@
    "claimOpen": "Open the claim pack",
    "claimOpenBody": "Value by room, missing receipts, warranties ending, and one file for the insurer.",
    "packHealth": "Your pack right now",
-   "claimExportAll": "Export the whole pack (PDF)"
+   "claimExportAll": "Export the whole pack (PDF)",
+   "excessHint": "The first part of a claim you pay yourself. It is on your policy schedule.",
+   "payoutWaiting": "tick what was lost"
   },
   "ar": {
    "intro1Title": "غرفة واحدة في كل مرة",
@@ -326,7 +328,9 @@
    "claimOpen": "افتح ملف المطالبة",
    "claimOpenBody": "القيمة حسب الغرفة، والإيصالات الناقصة، والضمانات المنتهية، وملف واحد للمؤمِّن.",
    "packHealth": "ملفك الآن",
-   "claimExportAll": "صدّر الملف كاملاً (PDF)"
+   "claimExportAll": "صدّر الملف كاملاً (PDF)",
+   "excessHint": "الجزء الأول من المطالبة تدفعه أنت. تجده في جدول وثيقتك.",
+   "payoutWaiting": "علّم ما فُقد"
   }
  },
  "nav": [
