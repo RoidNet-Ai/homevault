@@ -1015,6 +1015,192 @@
      ]
     }
    ]
+  },
+  {
+   "id": "systems",
+   "titleEn": "Systems, ages and service dates",
+   "titleAr": "الأنظمة وأعمارها ومواعيد صيانتها",
+   "subtitleEn": "The first questions on any claim form are about age, not about value.",
+   "subtitleAr": "أول ما تسأل عنه أي مطالبة هو العمر، لا القيمة.",
+   "items": [
+    {
+     "id": "s1",
+     "titleEn": "Write the install date, not the purchase date",
+     "titleAr": "اكتب تاريخ التركيب لا الشراء",
+     "bodyEn": "A boiler bought in March and fitted in June is a June boiler. The guarantee usually starts at installation, and a claim asks for that date, not the receipt's.",
+     "bodyAr": "غلاية اشتُريت في مارس ورُكّبت في يونيو هي غلاية يونيو. الضمان يبدأ عادة عند التركيب، والمطالبة تطلب ذلك التاريخ لا تاريخ الإيصال.",
+     "tasks": [
+      {
+       "id": "s1t1",
+       "en": "Add the install date for each system",
+       "ar": "أضف تاريخ التركيب لكل نظام"
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "titleEn": "Keep the service record with the item",
+     "titleAr": "احفظ سجل الصيانة مع الغرض",
+     "bodyEn": "One line per visit, dated, with who did it. An insurer reading a serviced boiler treats it differently from one with no history, and a warranty claim needs the same proof.",
+     "bodyAr": "سطر لكل زيارة، مؤرخ، مع من قام بها. الشركة التي تقرأ سجلاً لغلاية مصانة تعاملها معاملة مختلفة عن واحدة بلا سجل، ومطالبة الضمان تحتاج الدليل نفسه.",
+     "tasks": [
+      {
+       "id": "s2t1",
+       "en": "Log the last service",
+       "ar": "سجّل آخر صيانة"
+      },
+      {
+       "id": "s2t2",
+       "en": "Put the next service date in the app",
+       "ar": "ضع موعد الصيانة القادم في التطبيق"
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "titleEn": "Know the age before it fails",
+     "titleAr": "اعرف العمر قبل أن يتعطل",
+     "bodyEn": "Roofs, boilers, water heaters and wiring all have a working life, and an insurer asks for the age of each. Writing the date down once turns that question into a number you already have.",
+     "bodyAr": "الأسقف والغلايات وسخانات الماء والتمديدات لها عمر افتراضي، والشركة تسأل عن عمر كل منها. كتابة التاريخ مرة تجعل السؤال رقماً جاهزاً عندك.",
+     "tasks": [
+      {
+       "id": "s3t1",
+       "en": "Record the age of roof, boiler and wiring",
+       "ar": "سجّل عمر السقف والغلاية والتمديدات"
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "titleEn": "Replace on a schedule, not on a failure",
+     "titleAr": "استبدل وفق موعد لا وفق عطل",
+     "bodyEn": "A water heater that fails at night usually takes the floor with it. Replacing on a planned date costs the unit; replacing after a flood costs the unit and the room.",
+     "bodyAr": "سخان يتعطل ليلاً يأخذ الأرضية معه عادة. الاستبدال في موعد مخطط يكلّف السخان؛ والاستبدال بعد فيضان يكلّف السخان والغرفة.",
+     "tasks": [
+      {
+       "id": "s4t1",
+       "en": "Set a replacement year for the oldest system",
+       "ar": "حدد سنة استبدال لأقدم نظام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firsthour",
+   "titleEn": "The first hour",
+   "titleAr": "الساعة الأولى",
+   "subtitleEn": "What you do before the insurer arrives decides how the claim goes.",
+   "subtitleAr": "ما تفعله قبل وصول الشركة يحدد مصير المطالبة.",
+   "items": [
+    {
+     "id": "h1",
+     "titleEn": "Safety before the record",
+     "titleAr": "السلامة قبل التسجيل",
+     "bodyEn": "Gas, water and electricity off, people out, fire brigade if there is any doubt. No photograph is worth standing in a flooded kitchen with the power on.",
+     "bodyAr": "أغلق الغاز والماء والكهرباء، أخرج الناس، واتصل بالدفاع المدني عند أي شك. لا صورة تستحق الوقوف في مطبخ مغمور والكهرباء تعمل.",
+     "tasks": [
+      {
+       "id": "h1t1",
+       "en": "Find and label the shut-offs now, not then",
+       "ar": "حدد المحابس وضع لافتات الآن لا حينها"
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "titleEn": "Photograph before you move anything",
+     "titleAr": "صوّر قبل أن تحرك شيئاً",
+     "bodyEn": "Wide shots first, then close-ups, then the serial plates. An adjuster can price damage they can see in place; they cannot price a pile in the garden.",
+     "bodyAr": "صور واسعة أولاً، ثم قريبة، ثم لوحات الأرقام التسلسلية. المقدر يقدّر الضرر المرئي في مكانه؛ ولا يقدّر كومة في الحديقة.",
+     "tasks": [
+      {
+       "id": "h2t1",
+       "en": "Take one wide shot of every affected room",
+       "ar": "التقط صورة واسعة لكل غرفة متأثرة"
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "titleEn": "Call the insurer the same day",
+     "titleAr": "اتصل بالشركة في اليوم نفسه",
+     "bodyEn": "Most policies require prompt notice, and the call creates a reference number that every later conversation hangs on. Write the number down where you will find it.",
+     "bodyAr": "معظم البوالص تشترط الإبلاغ السريع، والمكالمة تُنشئ رقماً مرجعياً تعلق عليه كل محادثة لاحقة. اكتب الرقم في مكان تجده.",
+     "tasks": [
+      {
+       "id": "h3t1",
+       "en": "Record the claim reference",
+       "ar": "سجّل الرقم المرجعي للمطالبة"
+      }
+     ]
+    },
+    {
+     "id": "h4",
+     "titleEn": "Keep every receipt for what you spend that night",
+     "titleAr": "احفظ كل إيصال لما تنفقه تلك الليلة",
+     "bodyEn": "Hotel, meals, a dehumidifier, a locksmith. Emergency spend is usually recoverable with receipts and usually refused without them.",
+     "bodyAr": "فندق، طعام، مجفف رطوبة، فتح أقفال. الإنفاق الطارئ يُسترد عادة بالإيصالات ويُرفض بدونها.",
+     "tasks": [
+      {
+       "id": "h4t1",
+       "en": "Start a claim folder the same night",
+       "ar": "ابدأ ملف مطالبة في الليلة نفسها"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moving",
+   "titleEn": "When you move",
+   "titleAr": "عند الانتقال",
+   "subtitleEn": "A move changes the address, the value and sometimes the cover.",
+   "subtitleAr": "الانتقال يغيّر العنوان والقيمة وأحياناً التغطية.",
+   "items": [
+    {
+     "id": "m1",
+     "titleEn": "Update the policy before the boxes",
+     "titleAr": "حدّث البوليصة قبل الصناديق",
+     "bodyEn": "Contents cover is written for an address. Between the two addresses there is a gap where a van full of your things is nobody's risk, so check what the policy says about transit.",
+     "bodyAr": "تغطية المحتويات مكتوبة لعنوان. بين العنوانين فجوة تكون فيها شاحنة أغراضك بلا تغطية، فتحقق مما تقوله البوليصة عن النقل.",
+     "tasks": [
+      {
+       "id": "m1t1",
+       "en": "Check the transit cover",
+       "ar": "تحقق من تغطية النقل"
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "titleEn": "Re-value what you own at the new place",
+     "titleAr": "أعد تقييم ما تملك في المكان الجديد",
+     "bodyEn": "A bigger flat fills up, and a smaller one hides things in storage. Both change the total, and the total is what the policy is priced on.",
+     "bodyAr": "الشقة الأكبر تمتلئ، والأصغر تدفع الأشياء إلى المخزن. كلاهما يغيّر الإجمالي، والإجمالي هو أساس سعر البوليصة.",
+     "tasks": [
+      {
+       "id": "m2t1",
+       "en": "Re-count the rooms after the move",
+       "ar": "أعد عدّ الغرف بعد الانتقال"
+      }
+     ]
+    },
+    {
+     "id": "m3",
+     "titleEn": "Keep the old inventory, dated",
+     "titleAr": "احفظ الجرد القديم مؤرخاً",
+     "bodyEn": "The list you made at the last address is the proof of what you owned before the move. Keep it rather than overwriting it.",
+     "bodyAr": "القائمة التي أعددتها في العنوان السابق دليل على ما كنت تملك قبل الانتقال. احفظها ولا تستبدلها.",
+     "tasks": [
+      {
+       "id": "m3t1",
+       "en": "Export the inventory before editing it",
+       "ar": "صدّر الجرد قبل تعديله"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

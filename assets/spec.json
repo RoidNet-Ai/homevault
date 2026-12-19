@@ -29,6 +29,179 @@
   "groupField": "room",
   "doneField": "done"
  },
+ "profile": {
+  "titleEn": "The home's details",
+  "titleAr": "بيانات البيت",
+  "introEn": "The facts you cannot look up at 2am: when the roof went on, where the water stops, who insures the place and what the policy is. Fill it once; copy it as a message for a plumber, a sitter or a claim.",
+  "introAr": "الحقائق التي لا يمكن البحث عنها في الثانية صباحاً: متى صُبّ السقف، وأين يُغلق الماء، ومن يؤمّن البيت وما رقم البوليصة. املأها مرة، وانسخها رسالةً للسباك أو الجليس أو المطالبة.",
+  "groups": [
+   {
+    "id": "property",
+    "titleEn": "The property",
+    "titleAr": "العقار",
+    "fields": [
+     {
+      "id": "address",
+      "labelEn": "Address",
+      "labelAr": "العنوان",
+      "hintEn": "As it appears on the policy",
+      "hintAr": "كما يظهر في البوليصة",
+      "type": "long"
+     },
+     {
+      "id": "built",
+      "labelEn": "Year built",
+      "labelAr": "سنة البناء",
+      "hintEn": "Or the year the extension was finished",
+      "hintAr": "أو سنة انتهاء التوسعة"
+     },
+     {
+      "id": "size",
+      "labelEn": "Size",
+      "labelAr": "المساحة",
+      "hintEn": "Square metres, and the number of rooms",
+      "hintAr": "متر مربع، وعدد الغرف"
+     },
+     {
+      "id": "tenure",
+      "labelEn": "Owned or rented",
+      "labelAr": "ملك أو إيجار",
+      "hintEn": "And the landlord's number if rented",
+      "hintAr": "ورقم المالك إن كان إيجاراً"
+     },
+     {
+      "id": "deeds",
+      "labelEn": "Where the deeds are",
+      "labelAr": "أين سندات الملك",
+      "hintEn": "The drawer, the bank, the solicitor",
+      "hintAr": "الدرج، البنك، المحامي"
+     }
+    ]
+   },
+   {
+    "id": "systems",
+    "titleEn": "Systems and their dates",
+    "titleAr": "الأنظمة وتواريخها",
+    "fields": [
+     {
+      "id": "roof",
+      "labelEn": "Roof",
+      "labelAr": "السقف",
+      "hintEn": "Installed, and the guarantee length",
+      "hintAr": "تاريخ التركيب ومدة الضمان"
+     },
+     {
+      "id": "boiler",
+      "labelEn": "Boiler or heating",
+      "labelAr": "الغلاية أو التدفئة",
+      "hintEn": "Installed, last serviced, who services it",
+      "hintAr": "تاريخ التركيب، آخر صيانة، من يقوم بها"
+     },
+     {
+      "id": "electric",
+      "labelEn": "Electric",
+      "labelAr": "الكهرباء",
+      "hintEn": "Last inspection and the certificate's date",
+      "hintAr": "آخر فحص وتاريخ الشهادة"
+     },
+     {
+      "id": "water",
+      "labelEn": "Water shut-off",
+      "labelAr": "محبس الماء",
+      "hintEn": "Where it is, and what it looks like",
+      "hintAr": "أين هو، وكيف يبدو",
+      "type": "long"
+     },
+     {
+      "id": "alarm",
+      "labelEn": "Alarm and locks",
+      "labelAr": "الإنذار والأقفال",
+      "hintEn": "Make, code holder, who has keys",
+      "hintAr": "النوع، حامل الرمز، من لديه مفاتيح"
+     }
+    ]
+   },
+   {
+    "id": "cover",
+    "titleEn": "Insurance",
+    "titleAr": "التأمين",
+    "fields": [
+     {
+      "id": "insurer",
+      "labelEn": "Insurer",
+      "labelAr": "شركة التأمين",
+      "hintEn": "Name and the claims line",
+      "hintAr": "الاسم وخط المطالبات"
+     },
+     {
+      "id": "policy",
+      "labelEn": "Policy number",
+      "labelAr": "رقم البوليصة",
+      "hintEn": "And the renewal date",
+      "hintAr": "وتاريخ التجديد"
+     },
+     {
+      "id": "cover",
+      "labelEn": "What is covered",
+      "labelAr": "ما يغطيه التأمين",
+      "hintEn": "Buildings, contents, accidental damage, away from home",
+      "hintAr": "المبنى، المحتويات، الأضرار العرضية، خارج المنزل",
+      "type": "long"
+     },
+     {
+      "id": "excess",
+      "labelEn": "Excess",
+      "labelAr": "التحمل",
+      "hintEn": "The amount you pay before the insurer does",
+      "hintAr": "المبلغ الذي تدفعه قبل الشركة"
+     },
+     {
+      "id": "valuables",
+      "labelEn": "Items named on the policy",
+      "labelAr": "أغراض مذكورة في البوليصة",
+      "hintEn": "Jewellery, instruments, anything listed separately",
+      "hintAr": "مجوهرات، آلات، أي شيء مذكور بشكل منفصل",
+      "type": "long"
+     }
+    ]
+   },
+   {
+    "id": "people",
+    "titleEn": "Who to call",
+    "titleAr": "من تتصل به",
+    "fields": [
+     {
+      "id": "plumber",
+      "labelEn": "Plumber",
+      "labelAr": "السباك",
+      "hintEn": "Name and number",
+      "hintAr": "الاسم والرقم"
+     },
+     {
+      "id": "electrician",
+      "labelEn": "Electrician",
+      "labelAr": "الكهربائي",
+      "hintEn": "Name and number",
+      "hintAr": "الاسم والرقم"
+     },
+     {
+      "id": "handyman",
+      "labelEn": "The person who knows the house",
+      "labelAr": "من يعرف البيت",
+      "hintEn": "The one you call first",
+      "hintAr": "من تتصل به أولاً"
+     },
+     {
+      "id": "neighbour",
+      "labelEn": "Neighbour with a key",
+      "labelAr": "الجار الذي لديه مفتاح",
+      "hintEn": "Name and number",
+      "hintAr": "الاسم والرقم"
+     }
+    ]
+   }
+  ]
+ },
  "fields": [
   {
    "id": "item",
@@ -279,6 +452,9 @@
    "tabRecords": "Items",
    "tabTools": "Tools",
    "tabSettings": "Settings",
+   "childCardTitle": "The home's details",
+   "childCardBody": "Systems and their dates, the water shut-off, the insurer and who to call.",
+   "childCardAction": "Open the page",
    "kickerShort": "Home vault",
    "itemOne": "{n} item",
    "claimTotal": "Total value",
@@ -321,6 +497,9 @@
    "tabRecords": "الأغراض",
    "tabTools": "الحسابات",
    "tabSettings": "الإعدادات",
+   "childCardTitle": "بيانات البيت",
+   "childCardBody": "الأنظمة وتواريخها، ومحبس الماء، وشركة التأمين، ومن تتصل به.",
+   "childCardAction": "افتح الصفحة",
    "kickerShort": "خزنة المنزل",
    "itemOne": "{n} غرض",
    "claimTotal": "القيمة الإجمالية",
