@@ -317,6 +317,63 @@
        "ar": "صدّر الملف للمُقدّر"
       }
      ]
+    },
+    {
+     "id": "c4",
+     "titleEn": "Build the pack before you need it",
+     "titleAr": "جهّز الملف قبل أن تحتاجه",
+     "bodyEn": "The claim pack is worth nothing if you assemble it during a flood. Open it once a quarter: check the totals, look at what has no receipt, and fix one gap each time. Ten minutes a quarter is the difference between a paid claim and a long argument.",
+     "bodyAr": "ملف المطالبة لا قيمة له إن جمعته أثناء فيضان. افتحه مرة كل ثلاثة أشهر: راجع الإجماليات، وانظر ما لا إيصال له، وأصلح ثغرة واحدة كل مرة. عشر دقائق كل ثلاثة أشهر هي الفرق بين مطالبة مدفوعة وجدال طويل.",
+     "tasks": [
+      {
+       "id": "c4t1",
+       "en": "Open the pack and check the total",
+       "ar": "افتح الملف وراجع الإجمالي"
+      },
+      {
+       "id": "c4t2",
+       "en": "Fix one missing proof",
+       "ar": "أصلح دليلاً ناقصاً واحداً"
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "titleEn": "Keep the receipts where the list is",
+     "titleAr": "احفظ الإيصالات حيث القائمة",
+     "bodyEn": "A receipt in a drawer and a list on a phone are two halves of the same proof. The record has a photo field: take the picture when you buy, and the list and the proof never separate, not even when you move house.",
+     "bodyAr": "إيصال في درج وقائمة على الهاتف نصفان لدليل واحد. في القيد حقل صورة: التقط الصورة عند الشراء، فلا تفترق القائمة عن دليلها حتى عند الانتقال.",
+     "tasks": [
+      {
+       "id": "c5t1",
+       "en": "Photograph the receipt at purchase",
+       "ar": "صوّر الإيصال عند الشراء"
+      },
+      {
+       "id": "c5t2",
+       "en": "Attach it to the item's record",
+       "ar": "أرفقه بقيد الغرض"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "titleEn": "Re-check the total once a year",
+     "titleAr": "راجع الإجمالي مرة في السنة",
+     "bodyEn": "Policies have a contents limit and most people only discover theirs is too low after a loss. Once a year, compare the pack's total with the limit on your policy; the difference is either a phone call to your insurer or a decision you make knowingly.",
+     "bodyAr": "للوثائق سقف للمحتويات، وأكثر الناس يكتشفون أن سقفهم منخفض بعد الخسارة. مرة في السنة قارن إجمالي الملف بسقف وثيقتك؛ الفرق إما مكالمة لمؤمِّنك أو قرار تتخذه وأنت تعرف.",
+     "tasks": [
+      {
+       "id": "c6t1",
+       "en": "Compare the total with your policy limit",
+       "ar": "قارن الإجمالي بسقف وثيقتك"
+      },
+      {
+       "id": "c6t2",
+       "en": "Note the date you checked",
+       "ar": "دوّن تاريخ المراجعة"
+      }
+     ]
     }
    ]
   },
@@ -831,6 +888,129 @@
        "id": "hv-4-2",
        "en": "Check away-from-home cover",
        "ar": "تحقق من التغطية خارج المنزل"
+      }
+     ]
+    },
+    {
+     "id": "h4",
+     "titleEn": "One page for the five things that matter",
+     "titleAr": "صفحة واحدة للخمسة الأهم",
+     "bodyEn": "If the flat burned tonight, five items would be most of the money: the laptop, the jewellery, the bike, the camera, the instruments. Put them at the top of the pack with a photo, a serial number and a receipt each. The rest of the list can wait until morning.",
+     "bodyAr": "لو احترقت الشقة الليلة، خمسة أغراض ستكون معظم المال: الحاسوب والمجوهرات والدراجة والكاميرا والآلات. ضعها في أعلى الملف مع صورة ورقم تسلسلي وإيصال لكل منها. وبقية القائمة يمكن أن تنتظر إلى الصباح.",
+     "tasks": [
+      {
+       "id": "h4t1",
+       "en": "Name your five most valuable items",
+       "ar": "حدّد أغلى خمسة أغراض لديك"
+      },
+      {
+       "id": "h4t2",
+       "en": "Add serial numbers for each",
+       "ar": "أضف رقماً تسلسلياً لكل منها"
+      }
+     ]
+    },
+    {
+     "id": "h5",
+     "titleEn": "Serials are the proof that cannot be faked",
+     "titleAr": "الرقم التسلسلي دليل لا يُزوّر",
+     "bodyEn": "A photo proves a thing looked like that; a serial number proves it was yours. Photograph the plate, not the box, and put the number in the record. Pawn shops, repair shops and insurers all work from that number.",
+     "bodyAr": "الصورة تثبت أن الغرض كان بهذا الشكل؛ والرقم التسلسلي يثبت أنه كان لك. صوّر اللوحة لا الصندوق، وضع الرقم في القيد. محلات الرهن والتصليح والمؤمِّنون يعملون بهذا الرقم.",
+     "tasks": [
+      {
+       "id": "h5t1",
+       "en": "Photograph the serial plate",
+       "ar": "صوّر لوحة الرقم التسلسلي"
+      },
+      {
+       "id": "h5t2",
+       "en": "Record the number",
+       "ar": "سجّل الرقم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adjuster",
+   "titleEn": "How an adjuster reads your list",
+   "titleAr": "كيف يقرأ الخبير قائمتك",
+   "subtitleEn": "The four things that decide whether a claim is paid quickly or argued over.",
+   "subtitleAr": "أربعة أشياء تحدد إن كانت المطالبة تُدفع بسرعة أم تُجادل عليها.",
+   "items": [
+    {
+     "id": "a1",
+     "titleEn": "Ownership first",
+     "titleAr": "الملكية أولاً",
+     "bodyEn": "An adjuster starts with proof that the thing was yours: a receipt, a bank line, a photo of it in your home, a warranty card in your name. Value without ownership is a number they cannot pay. Keep one proof per item and mark the ones that have none.",
+     "bodyAr": "يبدأ الخبير بإثبات أن الغرض كان لك: إيصال أو حركة بنكية أو صورة له في منزلك أو بطاقة ضمان باسمك. القيمة بلا ملكية رقم لا يمكن دفعه. احفظ دليلاً واحداً لكل غرض وعلّم ما لا دليل له.",
+     "tasks": [
+      {
+       "id": "a1t1",
+       "en": "Give every item at least one proof",
+       "ar": "اجعل لكل غرض دليلاً واحداً على الأقل"
+      },
+      {
+       "id": "a1t2",
+       "en": "Mark the items with none",
+       "ar": "علّم الأغراض التي بلا دليل"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "titleEn": "Age decides the payout",
+     "titleAr": "العمر يحدد التعويض",
+     "bodyEn": "Most policies pay replacement cost minus depreciation, or the second-hand value, depending on the policy. A ten-year-old sofa is not paid as a new one. Recording the purchase date is what turns an argument into arithmetic, so it matters more than the price you paid.",
+     "bodyAr": "أكثر الوثائق تدفع تكلفة الاستبدال ناقص الإهلاك أو القيمة المستعملة حسب الوثيقة. أريكة عمرها عشر سنوات لا تُدفع كالجديدة. تسجيل تاريخ الشراء هو ما يحوّل الجدل إلى حساب، فهو أهم من السعر المدفوع.",
+     "tasks": [
+      {
+       "id": "a2t1",
+       "en": "Record the purchase date, not just the price",
+       "ar": "سجّل تاريخ الشراء لا السعر فقط"
+      },
+      {
+       "id": "a2t2",
+       "en": "Check what your policy pays",
+       "ar": "تحقق مما تدفعه وثيقتك"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "titleEn": "Photograph the room, not the object",
+     "titleAr": "صوّر الغرفة لا الغرض",
+     "bodyEn": "A photo of a single object proves it existed. A photo of the whole room proves where it was, what was around it, and that the damage is real. Four wide shots of a room, one from each corner, cover more than forty close-ups of a television.",
+     "bodyAr": "صورة غرض واحد تثبت وجوده. وصورة الغرفة كاملة تثبت مكانه وما حوله وأن الضرر حقيقي. أربع صور واسعة للغرفة من زواياها الأربع تغطي أكثر من أربعين صورة قريبة لتلفاز.",
+     "tasks": [
+      {
+       "id": "a3t1",
+       "en": "Take four corner shots of each room",
+       "ar": "التقط أربع صور لكل غرفة من زواياها"
+      },
+      {
+       "id": "a3t2",
+       "en": "Keep them with the room's items",
+       "ar": "احفظها مع أغراض تلك الغرفة"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "titleEn": "Say what you do not have",
+     "titleAr": "قل ما لا تملكه",
+     "bodyEn": "A claim with three honest gaps is treated better than one that looks complete and falls apart on the fourth question. If a receipt is gone, say when the item was bought and how it was paid; a bank statement or a delivery email often replaces the receipt.",
+     "bodyAr": "مطالبة فيها ثلاثة نقاط ناقصة بصدق تُعامل أفضل من مطالبة تبدو كاملة ثم تنهار عند السؤال الرابع. إن ضاع الإيصال فاذكر متى اشتريت الغرض وكيف دفعت؛ وكثيراً ما يقوم كشف الحساب أو بريد التوصيل مقام الإيصال.",
+     "tasks": [
+      {
+       "id": "a4t1",
+       "en": "List the items with no proof",
+       "ar": "اكتب الأغراض التي بلا دليل"
+      },
+      {
+       "id": "a4t2",
+       "en": "Look for a bank line or delivery email",
+       "ar": "ابحث عن حركة بنكية أو بريد توصيل"
       }
      ]
     }

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app.dart';
 import '../core/theme.dart';
 import '../data/store.dart';
+import '../report/export.dart';
 import '../ui/record_editor.dart';
 import '../ui/widgets.dart';
 
@@ -56,8 +57,12 @@ class SignaturePage extends StatelessWidget {
         icon: const Icon(Icons.add),
         label: Text(s.t('addRecord')),
       ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 18, 20, 160),
+      // The add button floats in the last strip of the screen, so the list
+      // stops above it: no card can run under the button.
+      body: Padding(
+        padding: const EdgeInsets.only(bottom: 92),
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 18, 20, 28),
         children: [
           PageHeader(
             kicker: s.t('kickerShort'),
@@ -165,7 +170,8 @@ class SignaturePage extends StatelessWidget {
               ),
               const SizedBox(height: 10),
             ],
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -258,6 +264,43 @@ class _ClaimPageState extends State<ClaimPage> {
 
     final items = c.sortedRecords;
     final selected = items.where((r) => _selected.contains('${r['id']}')).toList();
+
+    // What the pack itself is missing, before anyone has to claim: an item
+    // with no receipt, a warranty about to lapse, the rooms that hold the
+    // money. These three decide how the claim goes, so they sit above it.
+    final today = DateTime.now();
+    final horizon = today.add(const Duration(days: 365));
+    var noReceipt = 0;
+    var expiring = 0;
+    final byRoom = <String, num>{};
+    for (final r in items) {
+      if ('${r['receipt'] ?? ''}'.trim().isEmpty) noReceipt++;
+      final warranty = parseDate(r[c.spec.record.dateField]);
+      if (warranty != null &&
+          warranty.isAfter(today) &&
+          warranty.isBefore(horizon)) {
+        expiring++;
+      }
+      final room = '${r[c.spec.record.groupField] ?? ''}'.trim();
+      final label = room.isEmpty ? s.t('none') : room;
+      byRoom[label] = (byRoom[label] ?? 0) + c.amountOf(r);
+    }
+    final rooms = byRoom.entries.toList()
+      ..sort((a, b) => b.value.compareTo(a.value));
+
+    Future<void> exportPack({required bool pdf}) async {
+      final rows = selected.isEmpty ? items : selected;
+      final file =
+          pdf ? await buildPdfReport(c, rows) : await buildCsvReport(c, rows);
+      if (file == null) {
+        if (!context.mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(s.t('exportFailed'))),
+        );
+        return;
+      }
+      await shareFile(file, subject: s.t('claimTitle'));
+    }
     final gross = selected.fold<num>(0, (sum, r) => sum + c.amountOf(r));
     final excess = num.tryParse(_excess.text.trim()) ?? 0;
     final payout = gross - excess < 0 ? 0 : gross - excess;
@@ -273,19 +316,77 @@ class _ClaimPageState extends State<ClaimPage> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                Text(s.t('packHealth'), style: theme.textTheme.titleMedium),
+                const SizedBox(height: 10),
                 Row(
                   children: [
                     Expanded(
                       child: Figure(
-                        value: formatAmount(gross, c.currency),
-                        label: s.t('claimedValue'),
+                        value: '$noReceipt',
+                        label: s.t('claimNoReceipt'),
+                        color: noReceipt > 0 ? p.accent : p.ink,
+                        size: 20,
+                      ),
+                    ),
+                    Expanded(
+                      child: Figure(
+                        value: '$expiring',
+                        label: s.t('claimExpiring'),
+                        color: expiring > 0 ? p.accent : p.ink,
+                        size: 20,
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                SizedBox(
+                  height: 8,
+                  child: CustomPaint(
+                    painter: _RoomBarPainter(
+                      rooms: rooms,
+                      colors: [
+                        p.primary,
+                        p.accent,
+                        p.primarySoft,
+                        p.accentSoft,
+                        p.cardDeep,
+                      ],
+                      track: p.cardDeep,
+                    ),
+                    child: const SizedBox.expand(),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 14),
+          SectionCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Expanded(
+                      child: Figure(
+                        value: formatAmount(
+                          selected.isEmpty
+                              ? items.fold<num>(0, (a, r) => a + c.amountOf(r))
+                              : gross,
+                          c.currency,
+                        ),
+                        label: selected.isEmpty
+                            ? s.t('claimTotal')
+                            : s.t('claimedValue'),
                         size: 22,
                       ),
                     ),
                     Expanded(
                       child: Figure(
-                        value: '${selected.length}',
-                        label: s.t('claimedItems'),
+                        value:
+                            '${selected.isEmpty ? items.length : selected.length}',
+                        label: selected.isEmpty
+                            ? s.t('claimItems')
+                            : s.t('claimedItems'),
                         size: 22,
                       ),
                     ),
@@ -326,6 +427,12 @@ class _ClaimPageState extends State<ClaimPage> {
               ],
             ),
           ),
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            onPressed: () => exportPack(pdf: true),
+            icon: const Icon(Icons.ios_share),
+            label: Text(selected.isEmpty ? s.t('claimExportAll') : s.t('claimExport')),
+          ),
           const SizedBox(height: 16),
           Text(s.t('tickWhatWasLost'), style: theme.textTheme.titleLarge),
           const SizedBox(height: 8),
@@ -348,4 +455,44 @@ class _ClaimPageState extends State<ClaimPage> {
       ),
     );
   }
+}
+
+
+/// Value by room as one bar: which rooms carry the money, before the numbers.
+class _RoomBarPainter extends CustomPainter {
+  _RoomBarPainter({
+    required this.rooms,
+    required this.colors,
+    required this.track,
+  });
+
+  final List<MapEntry<String, num>> rooms;
+  final List<Color> colors;
+  final Color track;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final radius = Radius.circular(size.height / 2);
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(Offset.zero & size, radius),
+      Paint()..color = track,
+    );
+    final total = rooms.fold<num>(0, (sum, e) => sum + e.value);
+    if (total <= 0) return;
+    var x = 0.0;
+    for (var i = 0; i < rooms.length; i++) {
+      final width = size.width * (rooms[i].value / total);
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(
+          Rect.fromLTWH(x, 0, width, size.height),
+          radius,
+        ),
+        Paint()..color = colors[i % colors.length],
+      );
+      x += width;
+    }
+  }
+
+  @override
+  bool shouldRepaint(_RoomBarPainter old) => old.rooms != rooms;
 }
