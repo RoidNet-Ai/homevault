@@ -733,8 +733,8 @@
    "id": "insurer",
    "titleEn": "What an insurer asks for",
    "titleAr": "ما تطلبه شركة التأمين",
-   "subtitleEn": "Four kinds of proof, and the one most people cannot produce.",
-   "subtitleAr": "أربعة أنواع من الدليل، وأكثرها تعذراً على الناس.",
+   "subtitleEn": "Three proofs, the two terms that decide what gets paid, and the one field people forget: the report number.",
+   "subtitleAr": "ثلاثة أدلة، وبندان يحددان ما يُدفع، وحقل واحد ينساه الناس: رقم المحضر.",
    "items": [
     {
      "id": "ins-1",
