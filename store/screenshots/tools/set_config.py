@@ -78,10 +78,11 @@ APPLE = [
 # Play, from store/captures_play: the same five screens and the same seeds,
 # shot at 1080x1920 (360x640 logical) instead of 1170x2900.
 #
-# STATUS: provisional until the frames are checked by eye; the bottoms below
-# are solved against the Play captures (each one lands in a paper band, none
-# cuts a card), and the captions are written against what each Play crop shows
-# rather than carried over from the taller Apple crop.
+# The bottoms are solved against the Play captures: each lands in a paper band,
+# checked on the rendered frame (last paper row = bottom - 1), and no caption
+# grew a line that moved the card's top off 540. The captions are written
+# against what each Play crop shows, not carried over from the taller Apple
+# crop: Play shows less of a screen, so it promises less.
 PLAY = [
     ("rooms", (0, 0),
      "The total, and the rooms behind it",
