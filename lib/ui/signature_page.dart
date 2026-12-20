@@ -436,6 +436,9 @@ class _ClaimPageState extends State<ClaimPage> {
                   decoration: InputDecoration(
                     labelText: s.t('policyExcess'),
                     helperText: s.t('excessHint'),
+                    // The hint is a sentence: one line truncated it to "See yo…"
+                    // at a large text scale.
+                    helperMaxLines: 3,
                     prefixText: currencySymbols[c.currency],
                   ),
                 ),
@@ -448,27 +451,46 @@ class _ClaimPageState extends State<ClaimPage> {
                   ),
                   // The label keeps its own width and the value takes what is
                   // left, so "tick what was lost" wraps under itself instead of
-                  // running into "Expected payout". Arabic is short enough that
-                  // the old row only broke in English.
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(s.t('expectedPayout'),
-                          style: theme.textTheme.titleMedium),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Text(
-                          selected.isEmpty
-                              ? s.t('payoutWaiting')
-                              : formatAmount(payout, c.currency),
-                          textAlign: TextAlign.end,
-                          style: theme.textTheme.titleMedium?.copyWith(
-                            color: selected.isEmpty ? p.inkSoft : p.primary,
-                          ),
-                        ),
+                  // running into "Expected payout". At a large text scale or on
+                  // a narrow phone that left the hint a column one or two
+                  // letters wide - tic / k w / ha - so below that width the two
+                  // stack instead and the hint gets the full measure.
+                  child: LayoutBuilder(builder: (context, box) {
+                    final scale =
+                        MediaQuery.textScalerOf(context).scale(16) / 16;
+                    final label = Text(s.t('expectedPayout'),
+                        style: theme.textTheme.titleMedium);
+                    final value = Text(
+                      selected.isEmpty
+                          ? s.t('payoutWaiting')
+                          : formatAmount(payout, c.currency),
+                      textAlign: TextAlign.end,
+                      style: theme.textTheme.titleMedium?.copyWith(
+                        color: selected.isEmpty ? p.inkSoft : p.primary,
                       ),
-                    ],
-                  ),
+                    );
+                    if (box.maxWidth < 300 || scale > 1.15) {
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          label,
+                          const SizedBox(height: 6),
+                          Align(
+                            alignment: AlignmentDirectional.centerEnd,
+                            child: value,
+                          ),
+                        ],
+                      );
+                    }
+                    return Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        label,
+                        const SizedBox(width: 12),
+                        Expanded(child: value),
+                      ],
+                    );
+                  }),
                 ),
               ],
             ),

@@ -1,3 +1,4 @@
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -6,14 +7,21 @@ import 'package:homevault/app.dart';
 import 'package:homevault/data/store.dart';
 import 'package:homevault/ui/signature_page.dart';
 
-/// "Expected payout" and its waiting text sat in one row, and in English the
-/// waiting text ran into the label: the row was sized for one string and Arabic
-/// happened to fit. This opens the claim builder at the narrowest shipping width
-/// and asserts the two do not overlap.
+/// The payout row was a label and a value side by side with the value unsized,
+/// so "tick what was lost" ran into "Expected payout" in English. Sized, it then
+/// lost its column at a large text scale and wrapped one or two letters per line
+/// - tic / k w / ha - which a real capture at 320dp showed. This holds the row to
+/// a readable measure at the small width and the large scale, and holds the
+/// excess hint to wrapping rather than truncating to "See yo…".
+///
+/// Nothing here measures pixels against a font: the test font draws every glyph
+/// as a square, so only the shape of the layout is asserted - how many lines, and
+/// whether a line kept a usable width.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('the payout label and its waiting text do not overlap', (tester) async {
+  testWidgets('the payout hint keeps a readable measure at 320dp and 1.3',
+      (tester) async {
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     tester.platformDispatcher.textScaleFactorTestValue = 1.3;
@@ -26,8 +34,6 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
 
     final s = controller.strings;
-    // Open the builder directly: the route is what the room map's header button
-    // pushes, and scrolling to that button at 320dp is a second test's problem.
     tester.state<NavigatorState>(find.byType(Navigator)).push(
           MaterialPageRoute<void>(builder: (_) => const ClaimPage()),
         );
@@ -39,20 +45,27 @@ void main() {
         find.byType(ListView).first, const Offset(0, -180));
     await tester.pumpAndSettle();
 
-    final label = find.text(s.t('expectedPayout'));
-    final waiting = find.text(s.t('payoutWaiting'));
-    expect(label, findsOneWidget, reason: 'the payout row is not on the screen');
-    expect(waiting, findsOneWidget);
+    final hintText = s.t('payoutWaiting');
+    final hint = tester.renderObject<RenderParagraph>(find.text(hintText));
+    // One box per line: the boxes of a selection over the whole string, grouped
+    // by their top edge.
+    final boxes = hint.getBoxesForSelection(
+        TextSelection(baseOffset: 0, extentOffset: hintText.length));
+    final byLine = <double, double>{};
+    for (final b in boxes) {
+      byLine[b.top] = (byLine[b.top] ?? 0) + b.right - b.left;
+    }
+    final lines = byLine.length;
+    expect(lines <= 3, isTrue,
+        reason: 'the hint took $lines lines: it has lost its column');
+    final narrowest = byLine.values.reduce((a, b) => a < b ? a : b);
+    expect(narrowest > 40, isTrue,
+        reason: 'the narrowest hint line is ${narrowest}px wide, which is a '
+            'column of one or two letters, not words');
 
-    final labelRect = tester.getRect(label);
-    final waitingRect = tester.getRect(waiting);
-    expect(waitingRect.left >= labelRect.right - 0.5, isTrue,
-        reason: 'the waiting text starts at ${waitingRect.left} and the label '
-            'ends at ${labelRect.right}: they overlap');
-    // This page has an unrelated overflow at 320dp that is not this row; it is
-    // reported separately rather than swallowed here.
-    final other = tester.takeException();
-    // ignore: avoid_print
-    if (other != null) print('OTHER_PAGE_FAULT:$other');
+    final helper = tester.renderObject<RenderParagraph>(find.text(s.t('excessHint')));
+    expect(helper.didExceedMaxLines, isFalse,
+        reason: 'the excess hint is truncated instead of wrapped');
+    expect(tester.takeException(), isNull);
   });
 }
