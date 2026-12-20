@@ -249,8 +249,13 @@ Future<AppController> _boot({required bool arabic}) async {
   return AppController.load();
 }
 
+/// Where the current pass writes. Apple captures go to store/captures, Play
+/// captures to store/captures_play: same screens, same seeds, two sizes.
+String _shootDir = '';
+
 Future<void> _shoot(WidgetTester tester, GlobalKey key, String name) async {
-  final path = '${captureDir()}/$name.png';
+  final dir = _shootDir.isEmpty ? captureDir() : _shootDir;
+  final path = '$dir/$name.png';
   if (File(path).existsSync()) return;
   final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
   await tester.runAsync(() async {
@@ -306,10 +311,20 @@ void main() {
   testWidgets('capture en and ar frames', (tester) async {
     debugDisableShadows = false;
     addTearDown(() => debugDisableShadows = true);
-    tester.view.physicalSize = const Size(1170, 2900);
-    tester.view.devicePixelRatio = 3.0;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
+
+    // Apple 6.7in at 1170x2900, then Play's 9:16 at 1080x1920 (360x640 logical,
+    // a real Play phone). Same pages, same seeds, measured separately: the Play
+    // card is a different height, so its bands are not the Apple ones.
+    for (final pass in const [
+      (size: Size(1170, 2900), dir: ''),
+      (size: Size(1080, 1920), dir: '_play'),
+    ]) {
+    tester.view.physicalSize = pass.size;
+    tester.view.devicePixelRatio = 3.0;
+    _shootDir = captureDir() + pass.dir;
+    Directory(_shootDir).createSync(recursive: true);
 
     for (final arabic in [false, true]) {
       final suffix = arabic ? '_ar' : '';
@@ -398,6 +413,7 @@ void main() {
 
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pump();
+    }
     }
   }, timeout: const Timeout(Duration(seconds: 240)));
 }
