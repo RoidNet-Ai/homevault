@@ -68,3 +68,22 @@ quietly runs out." - rather than adding a category (which would mean inventing
 how insurers treat it) or saying four (true today, wrong the day a category is
 added). The captures were re-shot after the fix (`71f2592`), and only frames 05
 changed.
+
+## Play, in progress
+
+Captures: `store/captures_play`, same test, second pass at 1080x1920 (360x640
+logical at 3x), same five screens, same seeds.
+
+Geometry, measured on the rendered Play frames, not assumed: the Play canvas is
+1080x1920, the card's top edge is canvas row 540, and one capture row is 0.9104
+canvas rows (the capture is 1080 wide and the card is 984 wide). So a frame
+bottom B shows capture rows `0 .. (B - 540) / 0.9104`, and the default bottom
+1760 shows about 1340 of the capture's 1920 rows.
+
+Card top edges in the Play `rooms` frame at bottom 1760: 794 (the home's
+details), 1240 (the totals card), 1477 (Bedroom), 1649 (next). Read the gaps
+just above those numbers as the candidate cut rows.
+
+Status: not solved. The first pass cut a card in 01, 02, 04 and 05. The PLAY
+list in `set_config.py` carries a STATUS line saying so, and no Play PNGs are
+in the tree yet.
