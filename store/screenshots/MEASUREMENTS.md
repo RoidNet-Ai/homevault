@@ -9,6 +9,41 @@ wide, so one capture pixel is 0.98974 canvas pixels and the card's top edge is
 canvas row 660. A frame's bottom is `660 + row * 0.98974` for the last capture
 row it shows.
 
+## The method, so the next set measures rather than copies
+
+Every number in this file came from the frame it describes, in this order:
+
+1. **Find the card's top row in a rendered frame**, not in the canvas code: scan
+   the PNG for the first row where the app's paper colour spans most of the
+   card's width. Apple 660, Play 540. If a caption grows a line, this moves, so
+   it is measured again after any caption change.
+2. **Find the scale from two known features**, one in the capture and the same
+   one in the frame. Apple 0.98974 (capture 1170 wide into a 1158 card), Play
+   0.9104 (1080 into 984). A bottom B then shows capture rows
+   `0 .. (B - card top) / scale`, and an offset o shows `o .. o + that`.
+3. **Find the bands in the capture**: rows that are pure paper across the card
+   width. A frame may only end on one of those. Blank rows *inside* a card are
+   not bands - a card's fill is a different colour from the paper, and a card's
+   border row is not paper either, which is what catches a cut that slices a
+   card instead of stopping between two.
+4. **Pick the band nearest the shared bottom line**, write the bottom, render,
+   and **check on the rendered frame that the last paper row equals the bottom
+   minus one**. That last check is the one that catches a card starting where
+   the numbers said there was paper; it has caught it three times.
+5. Where no band is reachable - the records list is one container taller than
+   the card - the frame ends in the blank between two rows of that container,
+   with no glyph and no divider cut, and this file says so for that frame.
+
+## One set, two languages
+
+The two languages do not show the same amount of a screen, and that is the
+rule, not an exception. Arabic cards are usually shorter, so an Arabic frame at
+the same bottom line reaches further down the same list: Play 04 shows three
+calculators in Arabic and two in English, and 05 shows one more chapter card in
+Arabic. Each frame is the honest crop for its own language, and its caption
+names only what that crop shows. Where a caption would have to promise the same
+thing in both languages, the shorter crop sets the words for both.
+
 ## Frames
 
 | # | capture | offset (en/ar) | card bottom (en/ar) | where it ends |
