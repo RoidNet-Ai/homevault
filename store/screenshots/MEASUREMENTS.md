@@ -69,21 +69,29 @@ how insurers treat it) or saying four (true today, wrong the day a category is
 added). The captures were re-shot after the fix (`71f2592`), and only frames 05
 changed.
 
-## Play, in progress
+## Play
 
 Captures: `store/captures_play`, same test, second pass at 1080x1920 (360x640
-logical at 3x), same five screens, same seeds.
+logical at 3x), same five screens, same seeds, same taps.
 
-Geometry, measured on the rendered Play frames, not assumed: the Play canvas is
-1080x1920, the card's top edge is canvas row 540, and one capture row is 0.9104
-canvas rows (the capture is 1080 wide and the card is 984 wide). So a frame
-bottom B shows capture rows `0 .. (B - 540) / 0.9104`, and the default bottom
-1760 shows about 1340 of the capture's 1920 rows.
+Geometry, measured on the rendered Play frames: canvas 1080x1920, card top row
+540, and one capture row is 0.9104 canvas rows (the capture is 1080 wide, the
+card 984). A bottom B shows capture rows `0 .. (B - 540) / 0.9104`; at B=1860
+that is 1450 of the capture's 1920 rows, so a Play frame shows less of a screen
+than an Apple frame and its caption has to be written for what it shows.
 
-Card top edges in the Play `rooms` frame at bottom 1760: 794 (the home's
-details), 1240 (the totals card), 1477 (Bedroom), 1649 (next). Read the gaps
-just above those numbers as the candidate cut rows.
+| # | capture | card bottom (en/ar) | what the frame shows |
+|---|---------|---------------------|----------------------|
+| 01 | rooms | 1806 / 1689 | the home's details, the $22,600 / 14 totals, and the Bedroom card complete |
+| 02 | records | 1599 / 1599 | the header, the search, the room filters, and the $22,600 totals card |
+| 03 | item | 1860 / 1860 | Item, Room, Category, Replacement value, Bought on, Warranty ends |
+| 04 | tools | 1664 / 1860 | English reaches two calculators, Arabic three |
+| 05 | chapter_hv | 1694 / 1749 | the chapter's intro and the first expanded card with its two answered steps |
 
-Status: not solved. The first pass cut a card in 01, 02, 04 and 05. The PLAY
-list in `set_config.py` carries a STATUS line saying so, and no Play PNGs are
-in the tree yet.
+Every one of the ten ends on a paper row (checked on the rendered frame, last
+paper row = bottom - 1), and every caption names only what its own crop shows:
+02 says "14 records, and the filters that cut them down" because the list
+itself is below the Play card, and 03 says "the value, the warranty, the room"
+because the serial is below it. Those are the Play captions, not the Apple ones.
+
+No screen was dropped for Play: all five have an honest frame at this height.

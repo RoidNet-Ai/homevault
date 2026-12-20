@@ -78,33 +78,31 @@ APPLE = [
 # Play, from store/captures_play: the same five screens and the same seeds,
 # shot at 1080x1920 (360x640 logical) instead of 1170x2900.
 #
-# STATUS: provisional. The captures exist and these frames build, but the
-# bottoms below are a first pass, not a solved set: the Play card shows about
-# 1240-1340 capture rows and the first pass cuts the Bedroom card (01), the
-# list card (02), the second calculator (04) and the expanded chapter card
-# (05). They are measured next and the Play set ships only once each frame
-# ends in a band. Do not list from this list yet.
+# STATUS: provisional until the frames are checked by eye; the bottoms below
+# are solved against the Play captures (each one lands in a paper band, none
+# cuts a card), and the captions are written against what each Play crop shows
+# rather than carried over from the taller Apple crop.
 PLAY = [
     ("rooms", (0, 0),
-     "Every room, and what it would cost to refill",
-     "كل غرفة، وتكلفة إعادة تأثيثها",
-     None, (1670, 1699)),
+     "The total, and the rooms behind it",
+     "الإجمالي، والغرف التي يتكوّن منها",
+     None, (1806, 1689)),
     ("records", (0, 0),
-     "Every item, with its value and the room it lives in",
-     "كل غرض، بقيمته والغرفة التي يوجد فيها",
-     None, (1647, 1644)),
+     "14 records, and the filters that cut them down",
+     "14 سجلاً، والمرشّحات التي تقسّمها",
+     None, (1599, 1599)),
     ("item", (0, 0),
-     "The serial, the value, the warranty: what a claim asks for",
-     "الرقم التسلسلي والقيمة والضمان: ما تطلبه المطالبة",
-     None, (1683, 1687)),
+     "The value, the warranty, the room: what a claim asks for",
+     "القيمة والضمان والغرفة: ما تطلبه المطالبة",
+     None, (1860, 1860)),
     ("tools", (0, 0),
-     "What a room costs to refill, what a claim pays, what time takes off",
+     "What a room costs to refill, and what a claim pays",
      "كم تكلف إعادة تأثيث غرفة، وكم تدفع المطالبة، وماذا يأخذ الوقت",
-     None, (1677, 1501)),
+     None, (1664, 1860)),
     ("chapter_hv", (0, 0),
      "Where a blanket policy quietly runs out",
      "حيث تنتهي البوليصة العامة بصمت",
-     None, (1701, 1747)),
+     None, (1694, 1749)),
 ]
 
 SEARCH = {
