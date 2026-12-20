@@ -1,8 +1,10 @@
 # Home Vault: what was measured, and why each frame ends where it does
 
-Captures are `store/captures`, shot by `test/store_shots_test.dart` from
-`f82e488` (stamped in `set_config.py` as `captures_commit`). Each capture is
-1170x2900: the app's own widget tree at phone size, no drawing on top.
+Two capture passes, both from `test/store_shots_test.dart` at `71f2592`
+(stamped in `set_config.py` as `captures_commit`): `store/captures` at
+1170x2900 for Apple, `store/captures_play` at 1080x1920 for Play. Same five
+screens, same seeds, same taps. Each capture is the app's own widget tree at
+phone size, with nothing drawn on top.
 
 Apple canvas is 1290x2796. The phone card is 396pt at scale 2.9242 = 1158px
 wide, so one capture pixel is 0.98974 canvas pixels and the card's top edge is
