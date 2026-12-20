@@ -822,8 +822,8 @@
    "id": "highvalue",
    "titleEn": "High-value items",
    "titleAr": "الأغراض عالية القيمة",
-   "subtitleEn": "The five categories where a blanket policy quietly runs out.",
-   "subtitleAr": "خمس فئات تنتهي عندها البوليصة العامة بصمت.",
+   "subtitleEn": "The categories where a blanket policy quietly runs out.",
+   "subtitleAr": "الفئات التي تنتهي عندها البوليصة العامة بصمت.",
    "items": [
     {
      "id": "hv-1",
