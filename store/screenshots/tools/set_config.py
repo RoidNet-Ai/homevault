@@ -18,7 +18,7 @@ APP = {
     # Captures live here, not in test/goldens: they are store art, not
     # regression goldens.
     "captures_dir": "store/captures",
-    "captures_commit": "PENDING",
+    "captures_commit": "f82e488984034a44a79c8cf787339b4d5873cb32",
     # The card's bottom edge is one line for the set, so every frame ends where
     # the next one does; a frame whose language cannot reach it without cutting
     # a card ends in the nearest gap below instead, and says so here.
@@ -35,17 +35,20 @@ APPLE = [
     ("rooms", (0, 0),
      "Every room, and what it would cost to refill",
      "كل غرفة، وتكلفة إعادة تأثيثها",
-     None, (2650, 2629)),
+     None, (2625, 2564)),
     # The list every item lives in, with the rooms as filters.
     ("records", (0, 0),
      "Every item, with its value and the room it lives in",
      "كل غرض، بقيمته والغرفة التي يوجد فيها",
      None, (2600, 2650)),
-    # One high-value item open: the serial, the receipt, the note.
+    # One high-value item open. The frame ends after the barcode field, in the
+    # blank above the receipt section: the receipt button and the note sit
+    # below the tallest card the canvas allows, so the frame stops before the
+    # section heading rather than dangling it at the card edge.
     ("item", (0, 0),
-     "The serial, the receipt, the note: the proof a claim needs",
-     "الرقم التسلسلي والإيصال والملاحظة: دليل المطالبة",
-     None, (2650, 2650)),
+     "The serial, the value, the warranty: what a claim asks for",
+     "الرقم التسلسلي والقيمة والضمان: ما تطلبه المطالبة",
+     None, (2529, 2533)),
     # The three calculators.
     ("tools", (0, 0),
      "What a room costs to refill, what a claim pays, what time takes off",
@@ -55,9 +58,9 @@ APPLE = [
     # the row above is empty paper, and starting there is what puts its last row
     # in the 2037-2145 band without touching the title.
     ("chapter_hv", (29, 0),
-     "The five categories a blanket policy caps",
-     "خمس فئات تحدّها البوليصة العامة",
-     None, (2650, 2650)),
+     "Where a blanket policy quietly runs out",
+     "حيث تنتهي البوليصة العامة بصمت",
+     None, (2500, 2588)),
 ]
 
 # Not in the set, and why:
