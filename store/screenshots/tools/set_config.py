@@ -1,0 +1,92 @@
+# -*- coding: utf-8 -*-
+"""The Home Vault store set, frame by frame.
+
+Every frame is a real capture from store/captures, written by the app's own
+widget test (test/store_shots_test.dart). Nothing here draws an app screen: if a
+capture is missing the frame cannot be built, which is the point.
+
+`offset` moves the capture up inside the card, in capture pixels (the captures
+are 1170 wide, three device pixels to the logical point). Every number below was
+measured on this app's own captures, never copied from another app's set.
+"""
+
+APP = {
+    "name_en": "Home Vault: Inventory & Claims",
+    "name_ar": "خزنة المنزل: الجرد والمطالبات",
+    "palette": dict(primary="#3B4A6B", paper="#F5F2EE", accent="#A8763E", ink="#191A1C"),
+    "motif": "registergrid",
+    # Captures live here, not in test/goldens: they are store art, not
+    # regression goldens.
+    "captures_dir": "store/captures",
+    "captures_commit": "PENDING",
+    # The card's bottom edge is one line for the set, so every frame ends where
+    # the next one does; a frame whose language cannot reach it without cutting
+    # a card ends in the nearest gap below instead, and says so here.
+    "phone_bottom": True,
+}
+
+# capture, offset (en, ar), caption en, caption ar, height, bottom (en, ar)
+#
+# Offsets are capture rows, measured on the captures named above. The rule is
+# the same one the set is built on: the first and the last visible row must both
+# fall in a band with no card pixel and no ink.
+APPLE = [
+    # The room map: the app's own home, with the running total.
+    ("rooms", (0, 0),
+     "Every room, and what it would cost to refill",
+     "كل غرفة، وتكلفة إعادة تأثيثها",
+     None, (2650, 2629)),
+    # The list every item lives in, with the rooms as filters.
+    ("records", (0, 0),
+     "Every item, with its value and the room it lives in",
+     "كل غرض، بقيمته والغرفة التي يوجد فيها",
+     None, (2600, 2650)),
+    # One high-value item open: the serial, the receipt, the note.
+    ("item", (0, 0),
+     "The serial, the receipt, the note: the proof a claim needs",
+     "الرقم التسلسلي والإيصال والملاحظة: دليل المطالبة",
+     None, (2650, 2650)),
+    # The three calculators.
+    ("tools", (0, 0),
+     "What a room costs to refill, what a claim pays, what time takes off",
+     "كم تكلف إعادة تأثيث غرفة، وكم تدفع المطالبة، وماذا يأخذ الوقت",
+     None, (2650, 2650)),
+    # The chapter where a blanket policy runs out. English opens 29 rows down:
+    # the row above is empty paper, and starting there is what puts its last row
+    # in the 2037-2145 band without touching the title.
+    ("chapter_hv", (29, 0),
+     "The five categories a blanket policy caps",
+     "خمس فئات تحدّها البوليصة العامة",
+     None, (2650, 2650)),
+]
+
+# Not in the set, and why:
+# - `claim`: the claim pack, in English, prints "Expected payout" and its
+#   waiting text in one row and the two overlap ("Expected payout tick what was
+#   lost"). Arabic fits. A frame of a collision is a frame of the bug.
+# - `chapter` (What an insurer actually asks for): the English title is cut to
+#   "What an insurer actually asks f..." by the app bar in one line. Arabic
+#   fits. Shot, held for the same reason.
+# - `chapter_hv_ar` and the other Arabic frames are in the set; nothing else was
+#   dropped for language reasons.
+
+PLAY = [
+    # Play ships none: the frames that fit the Apple card at these offsets have
+    # no band pair at the Play card height, and the two screens that would
+    # (rooms, records) are already on Apple. Play is added once the app's
+    # captures are re-shot at 1080x1920.
+]
+
+SEARCH = {
+    "capture": "rooms",
+    "claim_en": "A house, priced room by room",
+    "claim_ar": "بيت، مُقيَّم غرفةً غرفة",
+    "phone_top": 1080,
+    "headline_size": 118,
+}
+
+FEATURE = {
+    "capture": "records",
+    "promise_en": "Photograph it, price it, and the claim pack builds itself.",
+    "promise_ar": "صوّره، قيّمه، ويُبنى ملف المطالبة وحده.",
+}
