@@ -18,7 +18,7 @@ APP = {
     # Captures live here, not in test/goldens: they are store art, not
     # regression goldens.
     "captures_dir": "store/captures",
-    "captures_commit": "f82e488984034a44a79c8cf787339b4d5873cb32",
+    "captures_commit": "71f2592c66c092df2583a9a13f5a36ec6b9d87b5",
     # The card's bottom edge is one line for the set, so every frame ends where
     # the next one does; a frame whose language cannot reach it without cutting
     # a card ends in the nearest gap below instead, and says so here.

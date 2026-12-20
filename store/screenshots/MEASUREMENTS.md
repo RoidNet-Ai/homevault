@@ -58,10 +58,13 @@ Furnishings with the serial on the back of the case.
   offsets have no band pair at Play's 1080x1920 card height. Play needs the
   captures re-shot at 1080x1920, not a crop of these.
 
-## Found while framing, not fixed here
+## The sentence that counted
 
-`assets/content.json`, chapter `highvalue`: the subtitle says "The five
-categories where a blanket policy quietly runs out." and the chapter carries
-four category items (`hv-1`..`hv-4`) plus two section items (`h4`, `h5`). Four
-categories are listed under a five-category sentence. The frame's caption does
-not repeat the count.
+`assets/content.json`, chapter `highvalue`: the subtitle used to say "The five
+categories where a blanket policy quietly runs out." over four category items
+(`hv-1`..`hv-4`, plus two section items `h4`, `h5`). Fixed in `eb598a3` by
+taking the number out of the sentence - "The categories where a blanket policy
+quietly runs out." - rather than adding a category (which would mean inventing
+how insurers treat it) or saying four (true today, wrong the day a category is
+added). The captures were re-shot after the fix (`71f2592`), and only frames 05
+changed.
