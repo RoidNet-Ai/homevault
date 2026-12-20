@@ -127,7 +127,18 @@ class ChapterPage extends StatelessWidget {
     final arabic = c.arabic;
 
     return Scaffold(
-      appBar: AppBar(title: Text(chapter.title(arabic))),
+      // A long chapter title wraps to a second line rather than being cut
+      // mid-word: "What an insurer actually asks for" lost its last word in a
+      // 390dp bar at the default title size. Two lines fit in a 72dp bar at 18.
+      appBar: AppBar(
+        toolbarHeight: 64,
+        title: Text(
+          chapter.title(arabic),
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          style: theme.textTheme.titleMedium?.copyWith(fontSize: 16, height: 1.15),
+        ),
+      ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
         children: [

@@ -731,8 +731,8 @@
   },
   {
    "id": "insurer",
-   "titleEn": "What an insurer actually asks for",
-   "titleAr": "ما تطلبه شركة التأمين فعلاً",
+   "titleEn": "What an insurer asks for",
+   "titleAr": "ما تطلبه شركة التأمين",
    "subtitleEn": "Four kinds of proof, and the one most people cannot produce.",
    "subtitleAr": "أربعة أنواع من الدليل، وأكثرها تعذراً على الناس.",
    "items": [
@@ -822,8 +822,8 @@
    "id": "highvalue",
    "titleEn": "High-value items",
    "titleAr": "الأغراض عالية القيمة",
-   "subtitleEn": "The five categories where a blanket policy quietly runs out.",
-   "subtitleAr": "خمس فئات تنتهي عندها البوليصة العامة بصمت.",
+   "subtitleEn": "The categories where a blanket policy quietly runs out.",
+   "subtitleAr": "الفئات التي تنتهي عندها البوليصة العامة بصمت.",
    "items": [
     {
      "id": "hv-1",

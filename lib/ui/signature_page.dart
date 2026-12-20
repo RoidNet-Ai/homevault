@@ -446,18 +446,25 @@ class _ClaimPageState extends State<ClaimPage> {
                     color: p.primarySoft,
                     borderRadius: BorderRadius.circular(12),
                   ),
+                  // The label keeps its own width and the value takes what is
+                  // left, so "tick what was lost" wraps under itself instead of
+                  // running into "Expected payout". Arabic is short enough that
+                  // the old row only broke in English.
                   child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
+                      Text(s.t('expectedPayout'),
+                          style: theme.textTheme.titleMedium),
+                      const SizedBox(width: 12),
                       Expanded(
-                        child: Text(s.t('expectedPayout'),
-                            style: theme.textTheme.titleMedium),
-                      ),
-                      Text(
-                        selected.isEmpty
-                            ? s.t('payoutWaiting')
-                            : formatAmount(payout, c.currency),
-                        style: theme.textTheme.titleMedium?.copyWith(
-                          color: selected.isEmpty ? p.inkSoft : p.primary,
+                        child: Text(
+                          selected.isEmpty
+                              ? s.t('payoutWaiting')
+                              : formatAmount(payout, c.currency),
+                          textAlign: TextAlign.end,
+                          style: theme.textTheme.titleMedium?.copyWith(
+                            color: selected.isEmpty ? p.inkSoft : p.primary,
+                          ),
                         ),
                       ),
                     ],
