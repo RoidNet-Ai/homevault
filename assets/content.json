@@ -36,7 +36,7 @@
      "titleEn": "Write the replacement value, not the price you paid",
      "titleAr": "اكتب قيمة الاستبدال لا سعر الشراء",
      "bodyEn": "A sofa bought six years ago is replaced at today's price. Insurance settles on what it costs to put the item back, so that is the number worth recording.",
-     "bodyAr": "أريكة اشتريتها قبل ست سنوات تُستبدل بسعر اليوم. التأمين يسوّي على تكلفة إعادة الغرض، فهذا هو الرقم الجدير بالتسجيل.",
+     "bodyAr": "أريكة اشتريتها قبل ست سنوات تُستبدل بسعر اليوم. التأمين يعوّض على أساس تكلفة إعادة الغرض إلى البيت، فهذا هو الرقم الجدير بالتسجيل.",
      "tasks": [
       {
        "id": "a2t1",
@@ -74,7 +74,7 @@
      "titleEn": "Keep going one room a week",
      "titleAr": "استمر غرفة كل أسبوع",
      "bodyEn": "Seven rooms is seven weeks, and at the end the whole home is covered. The app keeps the progress, so stopping does not lose the work.",
-     "bodyAr": "سبع غرف سبعة أسابيع، وفي النهاية يكون البيت كله مغطى. التطبيق يحفظ التقدم، فالتوقف لا يضيع العمل.",
+     "bodyAr": "سبع غرف تعني سبعة أسابيع، وفي النهاية يكون البيت كله مغطى. التطبيق يحفظ التقدم، فالتوقف لا يضيع العمل.",
      "tasks": [
       {
        "id": "a4t1",
@@ -182,7 +182,7 @@
      "titleEn": "Enter the warranty end date",
      "titleAr": "أدخل تاريخ نهاية الضمان",
      "bodyEn": "The app shows what is ending soon, which is when an extended warranty is still worth buying and when a failing appliance is still free to fix.",
-     "bodyAr": "التطبيق يعرض ما ينتهي قريباً، وهو وقت ما يزال فيه الضمان الممتد جديراً بالشراء وإصلاح الجهاز المعطل مجانياً.",
+     "bodyAr": "التطبيق يعرض ما ينتهي قريباً، وهو الوقت الذي يبقى فيه الضمان الممتد جديراً بالشراء، ويبقى فيه إصلاح الجهاز المعطل مجانياً.",
      "tasks": [
       {
        "id": "c1t1",
@@ -215,7 +215,7 @@
      "titleEn": "Note what the warranty excludes",
      "titleAr": "دوّن ما يستثنيه الضمان",
      "bodyEn": "Water damage, accidental breakage and normal wear are usually outside it. Knowing that before the repair saves an argument at the counter.",
-     "bodyAr": "أضرار الماء والكسر العارض والاستهلاك الطبيعي عادةً خارج الضمان. معرفة ذلك قبل الإصلاح توفر جدالاً عند المحل.",
+     "bodyAr": "أضرار الماء والكسر العارض والاستهلاك الطبيعي عادةً خارج الضمان. معرفة ذلك قبل الإصلاح توفّر عليك جدالاً عند المحل.",
      "tasks": [
       {
        "id": "c3t1",
@@ -231,7 +231,7 @@
    "titleEn": "Building the claim pack",
    "titleAr": "بناء ملف المطالبة",
    "subtitleEn": "The list you made before the loss is the claim you can make after it.",
-   "subtitleAr": "القائمة التي أعددتها قبل الخسارة هي المطالبة التي تستطيعها بعدها.",
+   "subtitleAr": "القائمة التي أعددتها قبل الخسارة هي المطالبة التي تستطيع تقديمها بعدها.",
    "items": [
     {
      "id": "d1",
@@ -255,7 +255,7 @@
     {
      "id": "d2",
      "titleEn": "Read the policy before the emergency",
-     "titleAr": "اقرأ البوليصة قبل الطارئ",
+     "titleAr": "اقرأ البوليصة قبل وقوع الطارئ",
      "bodyEn": "The excess, the per-item cap and the total limit decide what a claim is worth. Ten minutes with the policy now is worth more than an hour on the phone later.",
      "bodyAr": "مبلغ التحمل وسقف الغرض والحد الإجمالي تحدد قيمة المطالبة. عشر دقائق مع البوليصة الآن أثمن من ساعة على الهاتف لاحقاً.",
      "tasks": [
@@ -274,7 +274,7 @@
     {
      "id": "d3",
      "titleEn": "Report the loss quickly and in writing",
-     "titleAr": "أبلغ عن الخسارة سريعاً وكتابةً",
+     "titleAr": "أبلغ عن الخسارة سريعاً وبالكتابة",
      "bodyEn": "Most policies set a reporting window. A short written notice with the date and a first list protects the claim while you finish the details.",
      "bodyAr": "معظم البوليصات تحدد مهلة للإبلاغ. إشعار مكتوب قصير بالتاريخ وقائمة أولية يحمي المطالبة أثناء إكمال التفاصيل.",
      "tasks": [
@@ -361,12 +361,12 @@
      "titleEn": "Re-check the total once a year",
      "titleAr": "راجع الإجمالي مرة في السنة",
      "bodyEn": "Policies have a contents limit and most people only discover theirs is too low after a loss. Once a year, compare the pack's total with the limit on your policy; the difference is either a phone call to your insurer or a decision you make knowingly.",
-     "bodyAr": "للوثائق سقف للمحتويات، وأكثر الناس يكتشفون أن سقفهم منخفض بعد الخسارة. مرة في السنة قارن إجمالي الملف بسقف وثيقتك؛ الفرق إما مكالمة لمؤمِّنك أو قرار تتخذه وأنت تعرف.",
+     "bodyAr": "للوثائق سقف للمحتويات، وأكثر الناس يكتشفون أن سقفهم منخفض بعد الخسارة. مرة في السنة قارن إجمالي الملف بسقف بوليصتك؛ الفرق إما مكالمة لمؤمِّنك أو قرار تتخذه وأنت تعرف.",
      "tasks": [
       {
        "id": "c6t1",
        "en": "Compare the total with your policy limit",
-       "ar": "قارن الإجمالي بسقف وثيقتك"
+       "ar": "قارن الإجمالي بسقف بوليصتك"
       },
       {
        "id": "c6t2",
@@ -408,7 +408,7 @@
      "titleEn": "Remove what you sold or gave away",
      "titleAr": "احذف ما بعته أو أهديته",
      "bodyEn": "An inventory with things you no longer own is a claim that gets questioned. Delete or note the removal the same week.",
-     "bodyAr": "جرد فيه أغراض لم تعد تملكها مطالبة تُشكَّك. احذف أو دوّن الإخراج في الأسبوع نفسه.",
+     "bodyAr": "جرد فيه أغراض لم تعد تملكها مطالبة يُشكَّك فيها. احذف أو دوّن الإخراج في الأسبوع نفسه.",
      "tasks": [
       {
        "id": "e2t1",
@@ -436,7 +436,7 @@
      "titleEn": "Back up the vault",
      "titleAr": "خذ نسخة من الخزنة",
      "bodyEn": "The inventory lives on this phone. A backup file kept outside it is what makes the work survive a lost or broken device.",
-     "bodyAr": "الجرد على هذا الهاتف. ملف نسخة احتياطية محفوظ خارجه هو ما يُبقي العمل بعد فقدان الجهاز أو تعطله.",
+     "bodyAr": "الجرد على هذا الهاتف. ملف نسخة احتياطية محفوظ خارجه هو ما يُبقي العمل قائماً بعد فقدان الجهاز أو تعطله.",
      "tasks": [
       {
        "id": "e4t1",
@@ -537,7 +537,7 @@
      "titleEn": "Bedroom: what to record",
      "titleAr": "غرفة النوم: ما يجب تسجيله",
      "bodyEn": "Clothing and bedding add up to more than people expect. Count them in bulk, then itemise anything expensive.",
-     "bodyAr": "الملابس والفراش يبلغان أكثر مما يتوقع الناس. احسبهما بالإجمالي ثم افصل ما هو غالٍ.",
+     "bodyAr": "قيمة الملابس والفراش أعلى مما يتوقع الناس. احسبهما بالإجمالي ثم افصل ما هو غالٍ.",
      "tasks": [
       {
        "id": "cat-bedroom-1",
@@ -830,7 +830,7 @@
      "titleEn": "Jewellery and watches",
      "titleAr": "المجوهرات والساعات",
      "bodyEn": "Usually capped per item unless listed separately. Photograph each piece on a plain surface with something for scale, and keep the valuation.",
-     "bodyAr": "عادةً مسقوفة لكل قطعة ما لم تُدرج منفصلة. صوّر كل قطعة على سطح بسيط مع شيء للمقياس، واحفظ التقييم.",
+     "bodyAr": "عادةً مسقوفة لكل قطعة ما لم تُدرج على حدة. صوّر كل قطعة على سطح بسيط مع شيء للمقياس، واحفظ التقييم.",
      "tasks": [
       {
        "id": "hv-1-1",
@@ -962,7 +962,7 @@
      "titleEn": "Age decides the payout",
      "titleAr": "العمر يحدد التعويض",
      "bodyEn": "Most policies pay replacement cost minus depreciation, or the second-hand value, depending on the policy. A ten-year-old sofa is not paid as a new one. Recording the purchase date is what turns an argument into arithmetic, so it matters more than the price you paid.",
-     "bodyAr": "أكثر الوثائق تدفع تكلفة الاستبدال ناقص الإهلاك أو القيمة المستعملة حسب الوثيقة. أريكة عمرها عشر سنوات لا تُدفع كالجديدة. تسجيل تاريخ الشراء هو ما يحوّل الجدل إلى حساب، فهو أهم من السعر المدفوع.",
+     "bodyAr": "أكثر البوالص تدفع تكلفة الاستبدال ناقص الإهلاك أو القيمة المستعملة، حسب البوليصة. أريكة عمرها عشر سنوات لا تُدفع كالجديدة. تسجيل تاريخ الشراء هو ما يحوّل الجدل إلى حساب، فهو أهم من السعر المدفوع.",
      "tasks": [
       {
        "id": "a2t1",
@@ -1021,7 +1021,7 @@
    "titleEn": "Systems, ages and service dates",
    "titleAr": "الأنظمة وأعمارها ومواعيد صيانتها",
    "subtitleEn": "The first questions on any claim form are about age, not about value.",
-   "subtitleAr": "أول ما تسأل عنه أي مطالبة هو العمر، لا القيمة.",
+   "subtitleAr": "أول ما يُسأل عنه في أي مطالبة هو العمر، لا القيمة.",
    "items": [
     {
      "id": "s1",
@@ -1112,7 +1112,7 @@
      "titleEn": "Photograph before you move anything",
      "titleAr": "صوّر قبل أن تحرك شيئاً",
      "bodyEn": "Wide shots first, then close-ups, then the serial plates. An adjuster can price damage they can see in place; they cannot price a pile in the garden.",
-     "bodyAr": "صور واسعة أولاً، ثم قريبة، ثم لوحات الأرقام التسلسلية. المقدر يقدّر الضرر المرئي في مكانه؛ ولا يقدّر كومة في الحديقة.",
+     "bodyAr": "صور واسعة أولاً، ثم قريبة، ثم لوحات الأرقام التسلسلية. الخبير يقدّر الضرر المرئي في مكانه، ولا يقدّر كومة في الحديقة.",
      "tasks": [
       {
        "id": "h2t1",
@@ -1163,7 +1163,7 @@
      "titleEn": "Update the policy before the boxes",
      "titleAr": "حدّث البوليصة قبل الصناديق",
      "bodyEn": "Contents cover is written for an address. Between the two addresses there is a gap where a van full of your things is nobody's risk, so check what the policy says about transit.",
-     "bodyAr": "تغطية المحتويات مكتوبة لعنوان. بين العنوانين فجوة تكون فيها شاحنة أغراضك بلا تغطية، فتحقق مما تقوله البوليصة عن النقل.",
+     "bodyAr": "تغطية المحتويات مكتوبة لعنوان. بين العنوانين فجوة تصبح فيها شاحنة أغراضك خارج أي تغطية، فتحقق مما تقوله البوليصة عن النقل.",
      "tasks": [
       {
        "id": "m1t1",

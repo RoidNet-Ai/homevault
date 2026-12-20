@@ -33,7 +33,7 @@
   "titleEn": "The home's details",
   "titleAr": "بيانات البيت",
   "introEn": "The facts you cannot look up at 2am: when the roof went on, where the water stops, who insures the place and what the policy is. Fill it once; copy it as a message for a plumber, a sitter or a claim.",
-  "introAr": "الحقائق التي لا يمكن البحث عنها في الثانية صباحاً: متى صُبّ السقف، وأين يُغلق الماء، ومن يؤمّن البيت وما رقم البوليصة. املأها مرة، وانسخها رسالةً للسباك أو الجليس أو المطالبة.",
+  "introAr": "الحقائق التي لا يمكن البحث عنها في الثانية صباحاً: متى صُبّ السقف، وأين يُغلق الماء، ومن يؤمّن البيت وما رقم البوليصة. املأها مرة، وانسخها رسالةً للسباك أو جليس الأطفال أو المطالبة.",
   "groups": [
    {
     "id": "property",
@@ -487,7 +487,7 @@
    "insuredValue": "قيمة الاستبدال",
    "buildClaim": "أنشئ مطالبة",
    "claimTitle": "ملف المطالبة",
-   "claimBody": "ما تملكه، وكم يساوي، وما يثبته، مرتباً بالطريقة التي يقرأها بها المؤمِّن.",
+   "claimBody": "ما تملكه، وكم يساوي، وما يثبت ملكيته، مرتباً بالطريقة التي يقرأها بها المؤمِّن.",
    "claimedValue": "القيمة المطالب بها",
    "claimedItems": "أغراض",
    "policyExcess": "مبلغ التحمل",
@@ -516,7 +516,7 @@
    "claimOpenBody": "القيمة حسب الغرفة، والإيصالات الناقصة، والضمانات المنتهية، وملف واحد للمؤمِّن.",
    "packHealth": "ملفك الآن",
    "claimExportAll": "صدّر الملف كاملاً (PDF)",
-   "excessHint": "تدفعها أنت أولاً. راجع وثيقتك.",
+   "excessHint": "تدفعها أنت أولاً. راجع بوليصتك.",
    "payoutWaiting": "علّم ما فُقد"
   }
  },
@@ -580,7 +580,7 @@
   "shortEn": "What you own, what it is worth, and the proof you will need.",
   "shortAr": "ما تملكه وقيمته والدليل الذي ستحتاجه.",
   "keywordsEn": "home inventory,insurance claim,contents,receipts,warranty,serial numbers,valuables,offline",
-  "keywordsAr": "جرد المنزل,مطالبة تأمين,محتويات,إيصالات,ضمان,أرقام تسلسلية,مقتنيات,دون,إنترنت",
+  "keywordsAr": "جرد المنزل,مطالبة تأمين,محتويات,إيصالات,ضمان,أرقام تسلسلية,مقتنيات,بدون إنترنت",
   "bodyEn": [
    "A record of what you own, room by room, with the proof an insurer asks for: a photo, the receipt, the serial number, the warranty date and what it would cost to replace.",
    "Totals are kept per room and for the home, so the number on the policy can be checked against the things actually in the house rather than against a guess made at renewal.",
@@ -591,9 +591,9 @@
   "bodyAr": [
    "سجل لما تملكه، غرفة غرفة، مع الدليل الذي يطلبه المؤمِّن: صورة وإيصال ورقم تسلسلي وتاريخ ضمان وكم يكلف استبداله.",
    "تُحفظ المجاميع لكل غرفة وللمنزل كله، فيمكن مقارنة الرقم في الوثيقة بما في البيت فعلاً لا بما خُمِّن عند التجديد.",
-   "بعد حريق أو فيضان أو سرقة، يبني التطبيق حزمة مطالبة قابلة للتصدير: أصناف الغرف المتأثرة بقيمها وصورها وإيصالاتها في ملف واحد بدل صندوق أحذية.",
-   "ثلاث حاسبات تغطي ما يُخطئ فيه الناس: مجموع الغرفة، والقيمة بعد الاستهلاك التي قد يعرضها المؤمِّن مقابل تكلفة الاستبدال، ورقم المطالبة لمجموعة أصناف.",
-   "يعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر صنفاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+   "بعد حريق أو فيضان أو سرقة، يبني التطبيق حزمة مطالبة قابلة للتصدير: أغراض الغرف المتأثرة بقيمها وصورها وإيصالاتها في ملف واحد بدل صندوق أحذية.",
+   "ثلاث حاسبات تغطي ما يُخطئ فيه الناس: مجموع الغرفة، والقيمة بعد الاستهلاك التي قد يعرضها المؤمِّن مقابل تكلفة الاستبدال، ورقم المطالبة لمجموعة أغراض.",
+   "يعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يتسع لخمسة عشر غرضاً في النسخة المجانية، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
   ],
   "notClaim": [
    "No insurance quote and no policy management: it prepares the evidence, your insurer decides.",
