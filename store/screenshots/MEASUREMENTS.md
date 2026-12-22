@@ -71,8 +71,11 @@ The captures came back byte-identical, and so did all twenty frames, in both lan
 change does not reach any screen this set shows. Only the stamp moved, which is now what proves the
 frames describe the merged build rather than the one they were shot on.
 
-`FEATURE` and `SEARCH` are empty here, so this set carries no feature graphic and no search
-creative. render.py used to die on that with a KeyError halfway through the languages, leaving one
-language unbuilt; graphics() now returns 0 when the block is empty. Play wants a 1024x500 feature
-graphic for a listing, so that asset is missing from this app, not merely unbuilt: nothing in the
-config names a capture or a promise line for it.
+The set now carries a feature graphic, graphics/<lang>/feature.png, built from the `rooms` capture
+with a promise line that names only what that screen shows: rooms, their items, and the replacement
+value behind each. `SEARCH` stays empty: a 1290x2796 ad creative is not a store asset.
+
+render.py used to die on an empty `FEATURE` or `SEARCH` block with a KeyError, after the English
+frames and before Arabic, leaving ten files that looked like a set. Both call sites now return 0 on
+an empty block. That failure mode is worth remembering: the output was not an error a person would
+notice, it was a set with a language missing.

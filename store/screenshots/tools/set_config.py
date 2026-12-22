@@ -91,4 +91,10 @@ PLAY = [
 ]
 
 SEARCH = {}
-FEATURE = {}
+FEATURE = {
+    # The room map, because the promise below is what that screen actually
+    # shows: rooms, the items in them, and the replacement value behind each.
+    "capture": "rooms",
+    "promise_en": "Every room, every item, and the replacement value behind each one",
+    "promise_ar": "كل غرفة، وكل عنصر، وقيمة الاستبدال وراء كل منها",
+}

@@ -145,6 +145,11 @@ h1{font-size:%dpx;font-weight:800;line-height:1.14;letter-spacing:-.01em}
         icon(MOTIFS.get(cfg.APP["motif"], "list"), 26, "#fff"), name, promise, src)
     shot(html, os.path.join(out_dir, lang, "feature.png"), (1024, 500))
 
+    # Same guard as FEATURE: an empty SEARCH block means this app has no
+    # 1290x2796 creative to build, and the render must not die after the
+    # feature graphic of the first language and leave the second unbuilt.
+    if not cfg.SEARCH:
+        return 1
     claim = cfg.SEARCH["claim_en"] if lang == "en" else cfg.SEARCH["claim_ar"]
     inner = "<div style='line-height:0'><img src='file://%s' style='display:block;width:396px'></div>" % src
     html = canvas2.canvas_html(p, lang, name, claim, "", inner, motif=cfg.APP["motif"],
