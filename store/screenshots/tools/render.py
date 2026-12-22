@@ -104,6 +104,11 @@ def frame(shot_cfg, lang, out, profile="apple"):
 
 
 def graphics(lang, out_dir):
+    # A set may carry no feature graphic: FEATURE is empty here, and an empty
+    # block means the app has no 1024x500 sheet to build, not that the render
+    # should die halfway through and leave one language unbuilt.
+    if not cfg.FEATURE:
+        return 0
     cap = cfg.FEATURE["capture"] + ("_ar" if lang == "ar" else "")
     src = capture_path(cap, "en")
     p = pal()
@@ -140,6 +145,11 @@ h1{font-size:%dpx;font-weight:800;line-height:1.14;letter-spacing:-.01em}
         icon(MOTIFS.get(cfg.APP["motif"], "list"), 26, "#fff"), name, promise, src)
     shot(html, os.path.join(out_dir, lang, "feature.png"), (1024, 500))
 
+    # Same guard as FEATURE: an empty SEARCH block means this app has no
+    # 1290x2796 creative to build, and the render must not die after the
+    # feature graphic of the first language and leave the second unbuilt.
+    if not cfg.SEARCH:
+        return 1
     claim = cfg.SEARCH["claim_en"] if lang == "en" else cfg.SEARCH["claim_ar"]
     inner = "<div style='line-height:0'><img src='file://%s' style='display:block;width:396px'></div>" % src
     html = canvas2.canvas_html(p, lang, name, claim, "", inner, motif=cfg.APP["motif"],
@@ -178,6 +188,14 @@ def main():
             graphics(lang, os.path.join(args.out, "graphics"))
             made += 2
     print("built %d files into %s (captures from %s)" % (made, args.out, cfg.APP["captures_commit"]))
+
+    # A render is not done until the frames are known to be free of the
+    # framework's debug banner: a flag in a harness can be dropped again, a pixel
+    # check cannot. Non-zero here fails the render.
+    import subprocess as _sp, sys as _sys
+    _check = os.path.join(os.path.dirname(os.path.abspath(__file__)), "check_frames.py")
+    if _sp.call([_sys.executable, _check, args.out]) != 0:
+        raise SystemExit("render refused: a frame carries the framework's debug banner")
 
 
 if __name__ == "__main__":
