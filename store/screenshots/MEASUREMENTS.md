@@ -58,3 +58,21 @@ Two captions are written against the crop rather than the screen. Play's records
 frame reaches no item row, so its caption counts what the frame shows, the
 fourteen and the total. Play's item frame stops at the warranty date, so its
 caption does not promise the serial number.
+
+## Re-stamped at ae2defa (origin/main merged into the set branch)
+
+The set was stamped 53d72db, shot on c215853, and the set branch never carried the app code
+merged since (lib/core/l10n.dart gained arUnit and countedNoun, plus the manifest and plist
+escapes). origin/main has no store/ directory at all: the harness and the set live only on
+store-art/homevault2, so main was merged into the branch and both capture dirs were deleted and
+re-shot at ae2defa.
+
+The captures came back byte-identical, and so did all twenty frames, in both languages. The l10n
+change does not reach any screen this set shows. Only the stamp moved, which is now what proves the
+frames describe the merged build rather than the one they were shot on.
+
+`FEATURE` and `SEARCH` are empty here, so this set carries no feature graphic and no search
+creative. render.py used to die on that with a KeyError halfway through the languages, leaving one
+language unbuilt; graphics() now returns 0 when the block is empty. Play wants a 1024x500 feature
+graphic for a listing, so that asset is missing from this app, not merely unbuilt: nothing in the
+config names a capture or a promise line for it.

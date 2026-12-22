@@ -104,6 +104,11 @@ def frame(shot_cfg, lang, out, profile="apple"):
 
 
 def graphics(lang, out_dir):
+    # A set may carry no feature graphic: FEATURE is empty here, and an empty
+    # block means the app has no 1024x500 sheet to build, not that the render
+    # should die halfway through and leave one language unbuilt.
+    if not cfg.FEATURE:
+        return 0
     cap = cfg.FEATURE["capture"] + ("_ar" if lang == "ar" else "")
     src = capture_path(cap, "en")
     p = pal()

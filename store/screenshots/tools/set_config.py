@@ -26,7 +26,7 @@ APP = {
     "motif": "registergrid",
     "captures_dir": "store/captures",
     "captures_dir_play": "store/captures_play",
-    "captures_commit": "53d72db4f67f8084a16740d7d159c6595ab24460",
+    "captures_commit": "ae2defa",
     "phone_bottom": True,
 }
 
