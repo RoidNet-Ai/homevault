@@ -1,3 +1,4 @@
+import 'package:clock/clock.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app.dart';
@@ -304,7 +305,7 @@ class _ClaimPageState extends State<ClaimPage> {
     // What the pack itself is missing, before anyone has to claim: an item
     // with no receipt, a warranty about to lapse, the rooms that hold the
     // money. These three decide how the claim goes, so they sit above it.
-    final today = DateTime.now();
+    final today = clock.now();
     final horizon = today.add(const Duration(days: 365));
     var noReceipt = 0;
     var expiring = 0;
