@@ -72,7 +72,11 @@ PLAY = [
      # shows: the fourteen and the total, not a row it cannot see.
      "Fourteen items, and what they add up to",
      "أربعة عشر غرضاً، وما تجمعه",
-     None, (1615, 1615)),
+     # 1640, in the paper between two rows. 1615 sat inside a line: the ink band
+     # in this capture runs 1575-1616 (en) and 1575-1624 (ar), so the card's
+     # bottom edge sliced the row's glyphs in both languages. The gap under it is
+     # 1617-1663 in English and 1625-1663 in Arabic, and 1640 is in both.
+     None, (1640, 1640)),
     # The calculators.
     ("tools", (0, 0),
      "What a room costs to refill, and what a claim pays",
