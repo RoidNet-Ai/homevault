@@ -72,22 +72,25 @@ PLAY = [
      # shows: the fourteen and the total, not a row it cannot see.
      "Fourteen items, and what they add up to",
      "أربعة عشر غرضاً، وما تجمعه",
-     # 1587, in the gap between the first row and the next. The capture's list is
+     # 1571, in the gap between the first row and the next. The capture's list is
      # clipped by the app's own viewport at row 1464 - a row's glyphs run to that
      # line and stop, in both languages - so no cut below 1464 can end on a whole
-     # row. 1587 is capture row 1431, the paper between "Fridge, two door" and the
-     # clipped row under it; the last row in the frame is whole and the list card
-     # runs to the frame's edge the way a scrolling list does.
-     None, (1587, 1587)),
+     # row. 1571 is capture row 1410, the paper between "Fridge, two door" and the
+     # next row, whose icon begins at 1423 as a light grey fill the ink rule does
+     # not count: 1431 left five rows of that icon along the bottom edge. At 1410
+     # the last row in the frame is whole and the list card runs to the edge the
+     # way a scrolling list does.
+     None, (1571, 1571)),
     # The calculators. English ended at 1677 with "This shows the" as its last
     # line and the rest of the sentence below the edge, inside a tile that was
-    # still open; 1817 is capture row 1745, under the third tile's closing edge
-    # (1725) and above the tab bar (1746), so the sentence ends "percentage." and
-    # the tile closes. Arabic reaches the same gap at 1506 and is unchanged.
+    # still open; 1815 is capture row 1743, under the third tile's closing edge
+    # (1725) and above the tab bar's pill (1744), so the sentence ends
+    # "percentage.", the tile closes and twelve rows of paper sit under it.
+    # Arabic reaches the same gap at 1506 and is unchanged.
     ("tools", (0, 0),
      "What a room costs to refill, and what a claim pays",
      "كم تكلف إعادة تأثيث غرفة، وكم تدفع المطالبة",
-     None, (1817, 1506)),
+     None, (1815, 1506)),
     # One item open.
     ("item", (0, 0),
      "The value, the warranty, and when it was bought",
