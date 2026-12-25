@@ -72,15 +72,16 @@ PLAY = [
      # shows: the fourteen and the total, not a row it cannot see.
      "Fourteen items, and what they add up to",
      "أربعة عشر غرضاً، وما تجمعه",
-     # 1571, in the gap between the first row and the next. The capture's list is
-     # clipped by the app's own viewport at row 1464 - a row's glyphs run to that
-     # line and stop, in both languages - so no cut below 1464 can end on a whole
-     # row. 1571 is capture row 1410, the paper between "Fridge, two door" and the
-     # next row, whose icon begins at 1423 as a light grey fill the ink rule does
-     # not count: 1431 left five rows of that icon along the bottom edge. At 1410
-     # the last row in the frame is whole and the list card runs to the edge the
-     # way a scrolling list does.
-     None, (1571, 1571)),
+     # 1389, capture row 1160: the paper between the totals card and the list.
+     # The capture's list is clipped by the app's own viewport at row 1464, so the
+     # row under the first one has its glyphs cut inside the screenshot and no
+     # bottom below 1464 ends on a whole row. Ending inside the list card left
+     # that sliced row visible with blank page under it, which reads as a broken
+     # screen; this ends above the list instead, so the last thing in the frame is
+     # the totals card closing on its own edge. The caption still says what the
+     # frame shows - the fourteen and what they add up to are the badge and the
+     # total on that card.
+     None, (1389, 1389)),
     # The calculators. English ended at 1677 with "This shows the" as its last
     # line and the rest of the sentence below the edge, inside a tile that was
     # still open; 1815 is capture row 1743, under the third tile's closing edge
