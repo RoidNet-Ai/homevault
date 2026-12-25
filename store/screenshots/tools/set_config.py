@@ -72,16 +72,22 @@ PLAY = [
      # shows: the fourteen and the total, not a row it cannot see.
      "Fourteen items, and what they add up to",
      "أربعة عشر غرضاً، وما تجمعه",
-     # 1640, in the paper between two rows. 1615 sat inside a line: the ink band
-     # in this capture runs 1575-1616 (en) and 1575-1624 (ar), so the card's
-     # bottom edge sliced the row's glyphs in both languages. The gap under it is
-     # 1617-1663 in English and 1625-1663 in Arabic, and 1640 is in both.
-     None, (1640, 1640)),
-    # The calculators.
+     # 1587, in the gap between the first row and the next. The capture's list is
+     # clipped by the app's own viewport at row 1464 - a row's glyphs run to that
+     # line and stop, in both languages - so no cut below 1464 can end on a whole
+     # row. 1587 is capture row 1431, the paper between "Fridge, two door" and the
+     # clipped row under it; the last row in the frame is whole and the list card
+     # runs to the frame's edge the way a scrolling list does.
+     None, (1587, 1587)),
+    # The calculators. English ended at 1677 with "This shows the" as its last
+    # line and the rest of the sentence below the edge, inside a tile that was
+    # still open; 1817 is capture row 1745, under the third tile's closing edge
+    # (1725) and above the tab bar (1746), so the sentence ends "percentage." and
+    # the tile closes. Arabic reaches the same gap at 1506 and is unchanged.
     ("tools", (0, 0),
      "What a room costs to refill, and what a claim pays",
      "كم تكلف إعادة تأثيث غرفة، وكم تدفع المطالبة",
-     None, (1677, 1506)),
+     None, (1817, 1506)),
     # One item open.
     ("item", (0, 0),
      "The value, the warranty, and when it was bought",
