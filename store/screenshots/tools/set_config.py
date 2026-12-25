@@ -65,7 +65,7 @@ PLAY = [
     ("rooms", (0, 0),
      "Every room, and what it would cost to refill",
      "كل غرفة، وتكلفة إعادة تأثيثها",
-     None, (1816, 1699)),
+     None, (1816, 1650)),
     # The list, with the rooms as filters.
     ("records", (0, 0),
      # No item row reaches this window, so the caption counts what the frame
@@ -91,7 +91,7 @@ PLAY = [
     ("chapter_hv", (0, 0),
      "Where a blanket policy quietly runs out",
      "حيث تنتهي البوليصة العامة بصمت",
-     None, (1726, 1781)),
+     None, (1640, 1781)),
 ]
 
 SEARCH = {}
