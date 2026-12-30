@@ -12,7 +12,6 @@
 // test draws boxes without them.
 import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/rendering.dart';
@@ -27,7 +26,6 @@ import 'package:homevault/data/store.dart';
 import 'package:homevault/ui/library_page.dart';
 import 'package:homevault/ui/record_editor.dart';
 import 'package:homevault/ui/signature_page.dart';
-import 'package:homevault/ui/tools_page.dart';
 
 import 'package:clock/clock.dart';
 
