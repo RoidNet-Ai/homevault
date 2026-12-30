@@ -37,7 +37,7 @@ class _IntroPagesState extends State<IntroPages> {
       (s.t('intro3Title'), s.t('intro3Body')),
     ];
 
-    return Scaffold(
+    final scaffold = Scaffold(
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
@@ -113,13 +113,31 @@ class _IntroPagesState extends State<IntroPages> {
                   }
                 },
                 child: Text(
-                  _index == pages.length - 1 ? s.t('introStart') : s.t('introNext'),
+                  _index == pages.length - 1
+                      ? s.t('introStart')
+                      : s.t('introNext'),
                 ),
               ),
             ],
           ),
         ),
       ),
+    );
+
+    // Back inside the first-run steps is a step back, never an exit: the person
+    // is reading how the app works, not trying to leave it.
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, result) {
+        if (didPop) return;
+        if (_index > 0) {
+          _controller.previousPage(
+            duration: const Duration(milliseconds: 260),
+            curve: Curves.easeOut,
+          );
+        }
+      },
+      child: scaffold,
     );
   }
 }
