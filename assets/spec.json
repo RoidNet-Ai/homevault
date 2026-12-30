@@ -26,6 +26,7 @@
   "titleField": "item",
   "amountField": "value",
   "dateField": "warranty",
+   "dueField": "warranty",
   "groupField": "room",
   "doneField": "done"
  },
