@@ -26,6 +26,8 @@ import 'package:homevault/data/store.dart';
 import 'package:homevault/ui/library_page.dart';
 import 'package:homevault/ui/record_editor.dart';
 import 'package:homevault/ui/signature_page.dart';
+import 'package:homevault/ui/profile_page.dart';
+import 'package:homevault/ui/settings_page.dart';
 
 import 'package:clock/clock.dart';
 
@@ -464,6 +466,53 @@ void main() {
         await tester.pump(const Duration(milliseconds: 500));
       }
       await _shoot(tester, chapterKey, 'chapter$suffix');
+
+
+      final libraryKey = GlobalKey();
+      await _pumpPage(tester, controller, libraryKey, const LibraryPage());
+      await _shoot(tester, libraryKey, 'library$suffix');
+
+      final settingsKey = GlobalKey();
+      await _pumpPage(tester, controller, settingsKey, const SettingsPage());
+      await _shoot(tester, settingsKey, 'settings$suffix');
+
+      final profileKey = GlobalKey();
+      await _pumpPage(tester, controller, profileKey, const ProfilePage());
+      await _shoot(tester, profileKey, 'profile$suffix');
+
+      final warrantyKey = GlobalKey();
+      await _pumpPage(
+          tester,
+          controller,
+          warrantyKey,
+          ChapterPage(
+            chapter: controller.content.chapters.firstWhere((c) => c.id == 'warranty'),
+          ),
+        );
+      final warrantyTile = find.byType(ExpansionTile).first;
+        if (warrantyTile.evaluate().isNotEmpty) {
+        await tester.tap(warrantyTile);
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 500));
+        }
+      await _shoot(tester, warrantyKey, 'chapter_warranty$suffix');
+
+      final firsthourKey = GlobalKey();
+      await _pumpPage(
+          tester,
+          controller,
+          firsthourKey,
+          ChapterPage(
+            chapter: controller.content.chapters.firstWhere((c) => c.id == 'firsthour'),
+          ),
+        );
+      final firsthourTile = find.byType(ExpansionTile).first;
+        if (firsthourTile.evaluate().isNotEmpty) {
+        await tester.tap(firsthourTile);
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 500));
+        }
+      await _shoot(tester, firsthourKey, 'chapter_firsthour$suffix');
 
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pump();
