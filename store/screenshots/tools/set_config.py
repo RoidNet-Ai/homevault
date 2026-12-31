@@ -45,7 +45,7 @@ APPLE = [
     # The claim pack: what it holds, the totals, and the payout row.
     ("claim", (0, 0),
      "What a claim is made of, and what it pays",
-     "ممّ تتكوّن المطالبة، وكم تدفع",
+     "مما تتكون المطالبة، وكم تدفع",
      None, (2489, 2475)),
     # The chapter where a blanket policy runs out.
     ("chapter_hv", (0, 0),
@@ -56,8 +56,28 @@ APPLE = [
     # caption counts nothing: the row count differs by language below the crop.
     ("chapter", (0, 0),
      "The kinds of proof an insurer asks for",
-     "أنواع الأدلة التي يطلبها المؤمِّن",
+     "أنواع الأدلة التي تطلبها شركة التأمين",
      None, (2530, 2485)),
+    ("records", (0, 0),
+     "Every item and its value in one list",
+     "كل غرض وقيمته في قائمة واحدة",
+     None, (2559, 2619)),
+    ("tools", (0, 0),
+     "What a room costs to refill, and what a claim pays",
+     "كم تكلف إعادة تأثيث غرفة، وكم تدفع المطالبة",
+     None, (2559, 2619)),
+    ("library", (0, 0),
+     "Guides for proof, warranties and claims",
+     "أدلة للإثبات والضمان والمطالبات",
+     None, (2559, 2619)),
+    ("chapter_warranty", (0, 0),
+     "Warranties and dates, kept in order",
+     "الضمانات والمواعيد مرتبة دائما",
+     None, (2559, 2619)),
+    ("profile", (0, 0),
+     "Your home details on one page",
+     "تفاصيل منزلك في صفحة واحدة",
+     None, (2559, 2619)),
 ]
 
 PLAY = [
@@ -71,7 +91,7 @@ PLAY = [
      # No item row reaches this window, so the caption counts what the frame
      # shows: the fourteen and the total, not a row it cannot see.
      "Fourteen items, and what they add up to",
-     "أربعة عشر غرضاً، وما تجمعه",
+     "14 غرضا وقيمتها الكلية",
      # 1389, capture row 1160: the paper between the totals card and the list.
      # The capture's list is clipped by the app's own viewport at row 1464, so the
      # row under the first one has its glyphs cut inside the screenshot and no
@@ -102,6 +122,19 @@ PLAY = [
      "Where a blanket policy quietly runs out",
      "حيث تنتهي البوليصة العامة بصمت",
      None, (1640, 1781)),
+    ("claim", (0, 0),
+     "What a claim is made of, and what it pays",
+     "مما تتكون المطالبة، وكم تدفع",
+     None, (1640, 1781)),
+    ("library", (0, 0),
+     "Guides for proof, warranties and claims",
+     "أدلة للإثبات والضمان والمطالبات",
+     None, (1640, 1781)),
+    ("profile", (0, 0),
+     "Your home details on one page",
+     "تفاصيل منزلك في صفحة واحدة",
+     None, (1640, 1781)),
+
 ]
 
 SEARCH = {}
