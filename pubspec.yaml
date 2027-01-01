@@ -1,7 +1,7 @@
 name: homevault
 description: "A home inventory by room: photos, receipts, serial numbers, warranty dates and replacement values, with a claim pack you can export after a fire, flood or theft."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+4
 
 environment:
   sdk: ^3.14.0
