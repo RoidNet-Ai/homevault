@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app.dart';
 import '../core/ads/ad_slots.dart';
-import '../core/ads/banner_ad_bar.dart';
+import '../core/billing.dart';
 import '../core/theme.dart';
 import '../data/store.dart';
 import '../report/export.dart';
@@ -189,6 +189,58 @@ class _RecordsPageState extends State<RecordsPage> {
                         label: s.t('yourRecords'),
                       ),
                     ),
+                  if (!Billing.isPro.value) ...[
+                    SectionCard(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Text(
+                              s.t('freeLimitBody', {
+                                'n': '${c.spec.freeLimit + c.adBonus}',
+                              }),
+                            style: theme.textTheme.bodyMedium,
+                          ),
+                          const SizedBox(height: 12),
+                          OutlinedButton.icon(
+                            onPressed: _busy
+                                ? null
+                                : () async {
+                                    final messenger =
+                                        ScaffoldMessenger.of(context);
+                                    setState(() => _busy = true);
+                                    final earned = await Ads.showRewarded();
+                                    if (!mounted) return;
+                                    setState(() => _busy = false);
+                                    if (!earned) {
+                                      messenger.showSnackBar(
+                                        SnackBar(
+                                          content:
+                                              Text(s.t('rewardedUnavailable')),
+                                        ),
+                                      );
+                                      return;
+                                    }
+                                    await c.grantAdBonus(
+                                      AppController.adRewardRecords,
+                                    );
+                                    if (!mounted) return;
+                                    messenger.showSnackBar(
+                                      SnackBar(
+                                        content: Text(s.t('rewardedEarned')),
+                                      ),
+                                    );
+                                  },
+                            icon: const Icon(
+                              Icons.play_circle_outline,
+                              size: 20,
+                            ),
+                            label: Text(s.t('rewardedOffer')),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 14),
+                  ],
                   const SizedBox(height: 14),
                   if (filtered.isEmpty)
                     SectionCard(
@@ -290,7 +342,6 @@ class _RecordsPageState extends State<RecordsPage> {
                 ],
               ),
             ),
-            const BannerAdBar(),
           ],
         ),
       ),
